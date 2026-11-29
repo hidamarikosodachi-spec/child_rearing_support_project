@@ -62,6 +62,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `note_article_draft.py` — 記事md → note 下書き（本文HTML貼付＋見出し画像）。公開はしない。
 - `note_article_update.py` — **公開済み記事のタイトル・本文を更新**（タイトルは公開後も変更できる）。⚠️ 下書きに対して使うと公開される事故があったため、`status != published` なら下書き保存で止まる。
 - `note_comment_post.py` / `note_comments_read.py` / `note_discover.py` / `capture_note_session.py` — 接触コメント一式（後述のガードレール必須）。
+- `note_follow.py` — **フォロー（F-1・2026-11-29 オーナー GO）**。`candidates`（候補・read-only）／`run --date D [--commit]`（`docs/drafts/note_follows/D.json` の相手をスキ＋フォロー）／`status`（フォロー返し率）。**1日5人まで・読んだ相手だけ**・ログ `.auth/note_follow_log.jsonl`・kill-switch は `STOP_COMMENTS` 共用。
 - `note_insights.py`（記事別PV/スキ/コメント）／`note_dashboard.py`（**インプレッション・フォロワーの日次推移**）／`note_contests.py`（開催中コンテストと常設お題を一覧）。
 - `note_thumbnail.py` — アイキャッチ1280x670（weasyprint→PyMuPDF）。`--title` / `--series` / `--subtitle` / `--out`。
 - `format_note_linebreaks.py` — 本文をモバイル可読の改行に整形。**公開前に必ず通す**。
@@ -220,7 +221,7 @@ set -a && . ./.env && set +a && cd web && \
 ## 不可侵の制約
 
 - **note の接触コメントで売り込まない**（URL・自己言及・誘導を書かない）。接触の質が生命線。
-- **接触コメントを完全自動化しない**。レート制限（他者≤3/日・自分≤5/日）、全操作ログ `.auth/note_comment_log.jsonl`、kill-switch `.auth/STOP_COMMENTS` を外さない。**BAN は不可逆で、web 資産をすべて失う**。
+- **接触コメントを完全自動化しない**。レート制限（他者≤3/日・自分≤5/日・**フォロー≤5/日**）、全操作ログ `.auth/note_comment_log.jsonl`、kill-switch `.auth/STOP_COMMENTS` を外さない。**BAN は不可逆で、web 資産をすべて失う**。
 - **投稿前に重複を確認する**（IG は削除できない）。
 - **医療・発達の断定をしない**。記事には必ず「こういうときは相談していい」の節と相談先（保健センター・小児科・子育て支援センター）を置く。
 - **教具・高額商品の購入を煽らない**。「買わなくてもできる」が編集方針。
