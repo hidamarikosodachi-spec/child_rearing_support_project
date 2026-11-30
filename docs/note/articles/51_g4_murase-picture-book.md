@@ -19,8 +19,8 @@ published_url: https://note.com/hidamari_sodachi/n/n688c18ac3d6d
 created: 2026-11-22
 author: オーナー改稿（2026-11-30・hidamari_note (1).md）／初稿 メインClaude
 note_tags: [子育て, 育児, 絵本, 読み聞かせ, 1歳, 2歳, 言葉の発達, 育児のヒント, 子育て研究]
-eyecatch_title: "日本の母親18人の|絵本の時間と語彙"
-eyecatch_tag: "追跡｜日本の読み聞かせ研究"
+eyecatch_title: "絵本を読んでいるとき|子どもが「あっ！」と言ったら？"
+eyecatch_tag: "1〜2歳｜絵本の時間"
 eyecatch_scene: "日本の家庭の夕方の和室。2歳前の子が、座布団の上で母親の膝に座り、動物の絵本の1ページを指さしている。母親は子の顔をのぞき込むように、ページを一緒に見ている。畳の上には、ほかの絵本が2冊ひらいてある。"
 source:
   - Murase T. Japanese mothers' utterances about agents and actions during joint picture-book reading. Frontiers in Psychology 5:357 (2014). DOI 10.3389/fpsyg.2014.00357（2026-11-22 OpenAlex の抄録と Europe PMC の抄録で照合。本文は未入手）

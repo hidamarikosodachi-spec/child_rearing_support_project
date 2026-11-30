@@ -18,8 +18,8 @@ published_url: https://note.com/hidamari_sodachi/n/nd1c0e6649d85
 created: 2026-11-12
 author: メインClaude（CEO・研究・実験ウィーク 7/7）
 note_tags: [子育て, 育児, 赤ちゃん, 1歳, 言葉の発達, オノマトペ, 声かけ, 育児のヒント, 子育て研究]
-eyecatch_title: "赤ちゃんは「音」と「形」の|結びつきを知っている？"
-eyecatch_tag: "実験｜14か月の言葉"
+eyecatch_title: "まだ話せない赤ちゃんは|言葉の「音」をどう聞く？"
+eyecatch_tag: "1歳2か月ごろ｜言葉の手がかり"
 eyecatch_scene: "14か月ごろの赤ちゃんが、床に座って、丸い積み木ととがった形の積み木を見比べている。母親が後ろで見守っている。居間の昼の光。"
 source:
   - Imai M, Miyazaki M, Yeung HH, Hidaka S, Kantartzis K, Okada H, Kita S. (2015). Sound symbolism facilitates word learning in 14-month-olds. PLoS ONE 10(2):e0116494. DOI 10.1371/journal.pone.0116494 / PMID 25695741（2026-11-12 Europe PMC の抄録全文で照合・本文は未入手）

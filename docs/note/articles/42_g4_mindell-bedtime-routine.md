@@ -18,8 +18,8 @@ published_url: https://note.com/hidamari_sodachi/n/n64e1ceee1e0a
 created: 2026-11-12
 author: メインClaude（CEO・研究・実験ウィーク 4/7）
 note_tags: [子育て, 育児, 寝かしつけ, 睡眠, 夜泣き, 0歳, 1歳, 2歳, 育児の悩み]
-eyecatch_title: "寝る前の習慣は、|続けた回数ぶん効く？"
-eyecatch_tag: "調査｜1万人の睡眠"
+eyecatch_title: "寝る前の流れが、毎晩|ばらばらになっていたら？"
+eyecatch_tag: "0〜5歳｜寝る前の習慣"
 eyecatch_scene: "夜の子ども部屋。母親が、パジャマ姿の2歳くらいの子どもと並んで布団に座り、絵本を読んでいる。枕元のライトのやさしい光。"
 source:
   - Mindell JA, Li AM, Sadeh A, Kwon R, Goh DY. (2015). Bedtime routines for young children: a dose-dependent association with sleep outcomes. Sleep 38(5):717-722. DOI 10.5665/sleep.4662 / PMID 25325483（2026-11-12 Europe PMC の抄録全文で照合・本文は未入手）

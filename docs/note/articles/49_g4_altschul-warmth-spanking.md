@@ -19,8 +19,8 @@ published_url: https://note.com/hidamari_sodachi/n/n68b63bf82307
 created: 2026-11-19
 author: メインClaude（CEO・研究（毎日1本））
 note_tags: [子育て, 育児, しつけ, 叩く, 体罰, 温かさ, 育児の悩み, 育児のヒント, 子育て研究]
-eyecatch_title: "温かさは社会性と|叩く罰は攻撃性と関連"
-eyecatch_tag: "追跡｜温かさと叩く罰の研究"
+eyecatch_title: "叩きそうになった夕方、|どうしたらいい？"
+eyecatch_tag: "幼い子との毎日｜温かさ"
 eyecatch_scene: "日本の家庭の夕方のリビング。3歳くらいの子どもが床に座り、母親がその横で目の高さに合わせてしゃがみ、笑顔でお絵かきの紙を一緒に見ている。机の上には麦茶のコップ。穏やかな空気で、叩く場面や怒った表情は描かない。"
 source:
   - Altschul I, Lee SJ, Gershoff ET. Hugs, Not Hits: Warmth and Spanking as Predictors of Child Social Competence. Journal of Marriage and Family 78(3):695-714. DOI 10.1111/jomf.12306（2026-11-19 OpenAlex と Europe PMC の抄録で照合。本文は未入手）

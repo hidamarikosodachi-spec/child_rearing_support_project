@@ -19,8 +19,8 @@ published_url: https://note.com/hidamari_sodachi/n/nfb46a3125272
 created: 2026-11-19
 author: メインClaude（CEO・研究（毎日1本））
 note_tags: [子育て, 育児, 感情, 声かけ, 癇癪, 4歳, 5歳, 育児のヒント, 子育て研究]
-eyecatch_title: "気持ちに名前をつける|親の練習を試した"
-eyecatch_tag: "試験｜感情コーチング"
+eyecatch_title: "「そんなことで泣かないの」と|言いそうになったら？"
+eyecatch_tag: "4〜5歳｜気持ちに寄り添う"
 eyecatch_scene: "4歳くらいの子どもが、玄関の上がり框に座り込んで泣いている。母親が子どもの横にしゃがんで、背中に手を添えて話しかけている。夕方の玄関。脱いだ靴が転がっている。"
 source:
   - Havighurst SS, Wilson KR, Harley AE, Prior MR, Kehoe C. (2010). Tuning in to Kids: improving emotion socialization practices in parents of preschool children - findings from a community trial. J Child Psychol Psychiatry 51(12):1342-1350. DOI 10.1111/j.1469-7610.2010.02303.x / PMID 20735794（2026-11-19 Europe PMC の抄録で照合・本文は未入手）

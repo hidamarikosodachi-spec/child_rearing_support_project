@@ -18,8 +18,8 @@ published_url: https://note.com/hidamari_sodachi/n/nc30569a2270b
 created: 2026-11-12
 author: メインClaude（CEO・研究・実験ウィーク 5/7）
 note_tags: [子育て, 育児, 言葉の発達, 会話, 脳, 4歳, 5歳, 研究, 育児の悩み]
-eyecatch_title: "会話のやりとりが多い子は|脳の「ことばの場所」が働いた"
-eyecatch_tag: "実験｜脳画像（fMRI）"
+eyecatch_title: "夕食のとき、子どもが|「でね、」と話しはじめたら？"
+eyecatch_tag: "4〜6歳｜会話のやりとり"
 eyecatch_scene: "食卓で、母親と5歳くらいの子どもが向かい合って、笑顔で話している。子どもが身を乗り出している。夕方のやわらかい光。"
 source:
   - Romeo RR, Leonard JA, Robinson ST, West MR, Mackey AP, Rowe ML, Gabrieli JDE. (2018). Beyond the 30-Million-Word Gap: Children's Conversational Exposure Is Associated With Language-Related Brain Function. Psychological Science 29(5):700-710. DOI 10.1177/0956797617742725 / PMID 29442613（2026-11-12 Europe PMC の抄録全文で照合・本文は未入手）

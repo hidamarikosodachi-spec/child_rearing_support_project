@@ -64,6 +64,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `note_comment_post.py` / `note_comments_read.py` / `note_discover.py` / `capture_note_session.py` — 接触コメント一式（後述のガードレール必須）。
 - `note_follow.py` — **フォロー（F-1・2026-11-29 オーナー GO）**。`candidates`（候補・read-only）／`run --date D [--commit]`（`docs/drafts/note_follows/D.json` の相手をスキ＋フォロー）／`status`（フォロー返し率）。**1日5人まで・読んだ相手だけ**・ログ `.auth/note_follow_log.jsonl`・kill-switch は `STOP_COMMENTS` 共用。
 - `note_insights.py`（記事別PV/スキ/コメント）／`note_dashboard.py`（**インプレッション・フォロワーの日次推移**）／`note_contests.py`（開催中コンテストと常設お題を一覧）。
+- `note_eyecatch_update.py` — **公開済み記事の見出し画像だけを差し替える**（`<article.md>... --commit`・API で反映確認）。題を付け替えたら画像の文字も合わせる。絵つきの見出し画像は `note_eyecatch_illust.py`（`--image <slug>.art.png` で絵を作り直さず文字だけ直せる）。
 - `note_thumbnail.py` — アイキャッチ1280x670（weasyprint→PyMuPDF）。`--title` / `--series` / `--subtitle` / `--out`。
 - `format_note_linebreaks.py` — 本文をモバイル可読の改行に整形。**公開前に必ず通す**。
 

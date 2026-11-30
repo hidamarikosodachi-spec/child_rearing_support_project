@@ -18,8 +18,8 @@ published_url: https://note.com/hidamari_sodachi/n/ne5d3102dc12b
 created: 2026-11-12
 author: メインClaude（CEO・研究・実験ウィーク 3/7）
 note_tags: [子育て, 育児, 言葉の発達, 語彙, 話しかけ, 1歳, 2歳, 育児のヒント, 子育て研究]
-eyecatch_title: "話しかけた言葉と|聞こえていただけの言葉"
-eyecatch_tag: "研究｜言葉の発達"
+eyecatch_title: "テレビの音や大人の会話は|子どもの言葉になる？"
+eyecatch_tag: "2歳ごろまで｜話しかけ"
 eyecatch_scene: "台所のテーブル。母親が1歳半くらいの子どもの方を向いて、やさしく話しかけている。背景で、別の大人が背中を向けて電話をしている。"
 source:
   - Weisleder A, Fernald A. (2013). Talking to children matters: early language experience strengthens processing and builds vocabulary. Psychological Science 24(11):2143-2152. DOI 10.1177/0956797613488145 / PMID 24022649（2026-11-12 Europe PMC の抄録全文で照合・本文は未入手）

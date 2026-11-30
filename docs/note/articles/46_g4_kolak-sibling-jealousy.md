@@ -19,8 +19,8 @@ published_url: https://note.com/hidamari_sodachi/n/ne2ec7f223e9c
 created: 2026-11-19
 author: メインClaude（CEO・研究（毎日1本））
 note_tags: [子育て, 育児, きょうだい, 上の子, 下の子, やきもち, 4歳, 育児のヒント, 子育て研究]
-eyecatch_title: "上の子の嫉妬は|2年半後のけんかと関連"
-eyecatch_tag: "追跡｜きょうだい嫉妬の研究"
+eyecatch_title: "下の子を抱っこしていると|上の子がじっと見ていたら？"
+eyecatch_tag: "4歳ごろ｜やきもち"
 eyecatch_scene: "日本の家庭の夕方の居間。4歳くらいの兄が、父親の膝の横に座ってこちらを見ている。父親は、床で寝返りをうつ生後16か月ほどの弟に手を伸ばしている。兄は口をとがらせ、絵本を胸に抱えている。"
 source:
   - Kolak AM, Volling BL. Sibling jealousy in early childhood: longitudinal links to sibling relationship quality. Infant and Child Development 20(2):213-226. DOI 10.1002/icd.690（2026-11-19 OpenAlex 経由の出版社抄録で照合。Europe PMC には収録なし・本文は未入手）

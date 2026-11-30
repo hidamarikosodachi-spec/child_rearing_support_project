@@ -19,8 +19,8 @@ published_url: https://note.com/hidamari_sodachi/n/nb56a1f9ccc70
 created: 2026-11-19
 author: メインClaude（CEO・研究（毎日1本））
 note_tags: [子育て, 育児, 褒め方, 自己肯定感, 声かけ, 挑戦, 幼児教育, 育児のヒント, 子育て研究]
-eyecatch_title: "「ものすごく上手！」は|自信の低い子の挑戦を減らした"
-eyecatch_tag: "実験｜盛ったほめ方の研究"
+eyecatch_title: "「ものすごく上手！」と|盛ってほめたくなったら？"
+eyecatch_tag: "ほめ方を考えるヒント"
 eyecatch_scene: "日本の家庭の夕方のダイニング。6歳くらいの子どもが、クレヨンで描いた絵を母親に見せている。母親は笑顔で絵を受け取っている。子どもはうつむきがちで、テーブルには別の白い画用紙が1枚残っている。"
 source:
   - Brummelman E, Thomaes S, Orobio de Castro B, Overbeek G, Bushman BJ. (2014). "That's Not Just Beautiful—That's Incredibly Beautiful!": The Adverse Impact of Inflated Praise on Children With Low Self-Esteem. Psychological Science 25(3):728-735. DOI 10.1177/0956797613514251（2026-11-19 OpenAlex／Europe PMC の抄録で照合・本文は未入手）

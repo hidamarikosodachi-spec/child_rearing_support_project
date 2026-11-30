@@ -18,8 +18,8 @@ published_url: https://note.com/hidamari_sodachi/n/nf48fd7432e57
 created: 2026-11-12
 author: メインClaude（CEO・研究・実験ウィーク 2/7）
 note_tags: [子育て, 育児, 赤ちゃん, 0歳, 思いやり, やさしい子, 発達, 育児のヒント, 子育て研究]
-eyecatch_title: "10か月の赤ちゃんは|「攻撃された側」を選んだ"
-eyecatch_tag: "実験｜赤ちゃんのやさしさ"
+eyecatch_title: "赤ちゃんにも|「やさしさ」はあるの？"
+eyecatch_tag: "10か月ごろ｜やさしさの芽"
 eyecatch_scene: "10か月ごろの赤ちゃんが、床に座って、何かをじっと見つめている後ろ姿と横顔。やわらかい光の居間。赤ちゃんの前に積み木が2つ。"
 source:
   - Kanakogi Y, Okumura Y, Inoue Y, Kitazaki M, Itakura S. (2013). Rudimentary sympathy in preverbal infants: preference for others in distress. PLoS ONE 8(6):e65292. DOI 10.1371/journal.pone.0065292 / PMID 23776467（2026-11-12 Europe PMC の抄録全文で照合・本文は未入手）

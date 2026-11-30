@@ -18,8 +18,8 @@ published_url: https://note.com/hidamari_sodachi/n/n40be80c6f7b0
 created: 2026-11-12
 author: メインClaude（CEO・研究・実験ウィーク 6/7）
 note_tags: [子育て, 育児, 褒め方, やる気, 声かけ, 2歳, 3歳, 研究, 育児の悩み]
-eyecatch_title: "1〜3歳の「がんばったね」は|5年後を予測した"
-eyecatch_tag: "追跡｜褒め方の研究"
+eyecatch_title: "子どもが積み木を積んで|こちらを見たら？"
+eyecatch_tag: "1〜3歳｜ほめ言葉"
 eyecatch_scene: "2歳くらいの子どもが、積み木を高く積んで、母親に見せている。母親は子どもの目の高さにしゃがんで、笑顔でうなずいている。昼の居間。"
 source:
   - Gunderson EA, Gripshover SJ, Romero C, Dweck CS, Goldin-Meadow S, Levine SC. (2013). Parent praise to 1- to 3-year-olds predicts children's motivational frameworks 5 years later. Child Development 84(5):1526-1541. DOI 10.1111/cdev.12064 / PMID 23397904（2026-11-12 Europe PMC の抄録全文で照合・本文は未入手）

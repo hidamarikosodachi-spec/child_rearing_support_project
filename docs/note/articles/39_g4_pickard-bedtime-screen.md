@@ -18,8 +18,8 @@ published_url: https://note.com/hidamari_sodachi/n/n2ab8af723dda
 created: 2026-11-12
 author: メインClaude（CEO・研究・実験ウィーク 1/7）
 note_tags: [子育て, 育児, 寝かしつけ, 睡眠, 動画, 1歳, 2歳, 育児のヒント, 子育て研究]
-eyecatch_title: "寝る前の動画をやめたら|2歳児の眠りは変わる？"
-eyecatch_tag: "実験｜幼児の睡眠"
+eyecatch_title: "寝る前の動画をやめたら|子どもの眠りは変わる？"
+eyecatch_tag: "1〜2歳｜夜の過ごし方"
 eyecatch_scene: "夜の寝室。2歳くらいの男の子が絵本を開いて座り、母親が隣で一緒に見ている。枕元にスタンドライトの暖かい光。タブレットは枕元にない。"
 source:
   - Pickard H, et al. (2024). Toddler Screen Use Before Bed and Its Effect on Sleep and Attention: A Randomized Clinical Trial. JAMA Pediatrics. DOI 10.1001/jamapediatrics.2024.3997 / PMID 39432278（2026-11-12 Europe PMC の抄録全文で照合・本文は未入手）
