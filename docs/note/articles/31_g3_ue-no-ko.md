@@ -119,7 +119,7 @@ template: v3
 
 **参考文献**
 
-Eradus, M., & Leijten, P. (2024). Parental differential warmth, hostility, and sibling differences in internalizing and externalizing behavior problems: A meta-analysis. Journal of Family Psychology.
+Eradus, M., Leijten, P. H. O., Melendez-Torres, G. J., Foo, X. Q., & Oliver, B. R. (2024). Parental differential warmth, hostility, and sibling differences in internalizing and externalizing behavior problems: A meta-analysis. Journal of Family Psychology, 38(3), 387-399.
 
 https://doi.org/10.1037/fam0001194
 
