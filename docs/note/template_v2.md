@@ -1,6 +1,6 @@
 ---
 tags: [note, template, writing]
-status: active
+status: superseded  # 2026-11-30 template_v3 に更新
 date: 2026-11-30
 related: [[monetization_strategy_v1]] [[exploration_v1]]
 ---
