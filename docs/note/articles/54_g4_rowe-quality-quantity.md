@@ -2,7 +2,7 @@
 title: "「もっと話しかけなきゃ」と焦る日は？｜1〜3歳の言葉を育む、話しかけの中身"
 title_before_2026_11_30: "たくさん話しかけられない日に — 親子50組を追った「話しかけの中身」の研究"
 slug: 54_g4_rowe-quality-quantity
-story_title: "話しかけの量と質｜50組を追った研究"
+story_title: "「もっと話しかけなきゃ」と焦る日は｜話しかけの中身"
 type: note_article
 article_no: 54
 series: "研究（毎日1本）"
@@ -15,8 +15,8 @@ ceo_reviewed: 2026-11-29
 created: 2026-11-29
 author: メインClaude（CEO・研究（毎日1本））
 note_tags: [子育ての悩み, 子育て, 育児, 言葉の発達, 話しかけ, 1歳, 2歳, 3歳, 子育て研究]
-eyecatch_title: "話しかけは量だけ？|語彙の多様さの研究"
-eyecatch_tag: "追跡｜話しかけの量と質"
+eyecatch_title: "「もっと話しかけなきゃ」と|焦る日は？"
+eyecatch_tag: "1〜3歳｜話しかけの中身"
 eyecatch_scene: "日本の家庭の夕方の台所。2歳ごろの子が踏み台に乗り、母親が切っている野菜をのぞき込んでいる。母親は包丁を置いて、子に向かって野菜の名前や、今日の保育園での出来事を話している。流しの横には洗いかごと麦茶のポットが見える。"
 source:
   - Rowe ML. A longitudinal investigation of the role of quantity and quality of child-directed speech in vocabulary development. Child Development 83(5):1762-1774 (2012). DOI 10.1111/j.1467-8624.2012.01805.x / PMID 22716950（2026-11-29 OpenAlex の抄録と Europe PMC の抄録で照合・両者一致。本文は未入手）

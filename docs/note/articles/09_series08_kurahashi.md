@@ -16,7 +16,7 @@ author: メインClaude（series_plan_v0.md §3フォーマット準拠・既存
 note_tags: [子育ての悩み, 子育て, 育児, 遊び, 幼児, 習い事, 見守る子育て, 倉橋惣三, 育児のヒント]
 eyecatch_title: "遊んでばかりで|大丈夫かなと思ったら"
 eyecatch_tag: "考え方｜倉橋惣三"
-eyecatch_scene: "日本の家庭の午後のリビング。4歳くらいの子どもが床に座ってブロックを高く積んでいて、そばにぬいぐるみが2つ並んでいる。母親は少し離れたソファに座り、スマートフォンをひざに伏せて、子どもの手元を見ている。"
+eyecatch_scene: "日本の家庭の午後のリビング。4歳くらいの子どもが床に座ってブロックを高く積んでいて、そばにぬいぐるみが2つ並んでいる。母親は少し離れたソファに座り、スマートフォンをひざに伏せて、子どもの手元を見ている。 親と子は、どちらも画面の右半分か上半分に、全身が見えるように描く。画面の左下は床や地面だけにして、人物を置かない。"
 source:
   - docs/note/series_plan_v0.md §3（連載フォーマット）§4.2（配信順第8回=倉橋惣三）
   - docs/knowledge/education_theories/tier_a/kurahashi-sozo/（kurahashi-sozo.md / practical_scenes.md / related_evidence.md）

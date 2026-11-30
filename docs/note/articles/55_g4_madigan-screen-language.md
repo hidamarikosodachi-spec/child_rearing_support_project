@@ -2,7 +2,7 @@
 title: "夕飯を作るあいだ、動画をつけた日は？｜12歳以下の子の研究から考える、画面と言葉"
 title_before_2026_11_30: "夕飯を作るあいだ、動画をつけた日に — 42の研究が見た「画面と言葉」"
 slug: 55_g4_madigan-screen-language
-story_title: "画面と言葉の42研究｜「時間」だけでなく「一緒に見る」"
+story_title: "動画をつけた日は｜画面と言葉の研究"
 type: note_article
 article_no: 55
 series: "研究（毎日1本）"
@@ -15,8 +15,8 @@ ceo_reviewed: 2026-11-29
 created: 2026-11-29
 author: メインClaude（CEO・研究（毎日1本））
 note_tags: [子育ての悩み, 子育て, 育児, スマホ, 動画, テレビ, 言葉の発達, 育児のヒント, 子育て研究]
-eyecatch_title: "画面と言葉の関連|42の研究から読む"
-eyecatch_tag: "メタ分析｜画面と言葉"
+eyecatch_title: "夕飯を作るあいだ、|動画をつけた日は？"
+eyecatch_tag: "研究｜画面と言葉"
 eyecatch_scene: "日本の家庭の夕方のリビング。ソファに座った親子が、ひとつのタブレットをのぞき込んでいる。2歳前後の子が画面を指さし、親はその指の先を見て、子の顔に耳を寄せている。ローテーブルには麦茶のコップが2つ。台所には洗い物が少し残っている。"
 source:
   - Madigan S, McArthur BA, Anhorn C, Eirich R, Christakis DA. Associations Between Screen Use and Child Language Skills: A Systematic Review and Meta-analysis. JAMA Pediatrics 174(7):665-675 (2020). DOI 10.1001/jamapediatrics.2020.0327 / PMID 32202633（2026-11-29 Europe PMC の抄録と OpenAlex の抄録で照合・両者一致。本文は未入手）

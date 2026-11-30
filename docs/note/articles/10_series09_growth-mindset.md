@@ -16,7 +16,7 @@ author: メインClaude（series_plan_v0.md §3フォーマット準拠・既存
 note_tags: [子育ての悩み, 子育て, 育児, ほめ方, 声かけ, 幼児, 成長マインドセット, 育児の悩み, 育児のヒント]
 eyecatch_title: "「すごいね」と|言いすぎかなと思ったら"
 eyecatch_tag: "考え方｜ほめ方"
-eyecatch_scene: "日本の家庭の夕方のダイニング。4歳くらいの子どもが、クレヨンで描いた絵を両手で持ち上げて、台所に立つ父親に見せている。父親は手を止めて体を子どものほうへ向け、絵をのぞき込んでいる。テーブルにはクレヨンの箱と画用紙。"
+eyecatch_scene: "日本の家庭の夕方のダイニング。4歳くらいの子どもが、クレヨンで描いた絵を両手で持ち上げて、台所に立つ父親に見せている。父親は手を止めて体を子どものほうへ向け、絵をのぞき込んでいる。テーブルにはクレヨンの箱と画用紙。 親と子は、どちらも画面の右半分か上半分に、全身が見えるように描く。画面の左下は床や地面だけにして、人物を置かない。"
 source:
   - docs/note/series_plan_v0.md §3（連載フォーマット）§4.2（配信順第9回=成長マインドセット）
   - docs/knowledge/education_theories/tier_a/growth-mindset/（growth-mindset.md / practical_scenes.md / related_evidence.md）
