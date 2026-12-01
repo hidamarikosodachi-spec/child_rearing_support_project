@@ -9,7 +9,10 @@ series: "研究（毎日1本）"
 category: research
 genre: G4
 tone: T2
-status: ceo_approved
+status: published
+note_draft_key: n6f260c65d1bf
+published: 2026-12-02
+published_url: https://note.com/hidamari_sodachi/n/n6f260c65d1bf
 ceo_review_required: false
 ceo_reviewed: 2026-11-29
 created: 2026-11-29
