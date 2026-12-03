@@ -1,83 +1,23 @@
 ---
 tags: [insights, kpi, observation]
 status: active
-updated: 2026-12-03
+updated: 2026-12-04
 updated_by: scripts/insights_all.py（自動生成・手編集しない）
 related: [[this_week]] [[backlog]] [[posting_schedule]]
 ---
 
 # 📊 反応ダッシュボード（全サイト・read-only）
 
-> 集計 2026-12-03 09:10 JST／前回比は 2026-12-02 集計との差。
+> 集計 2026-12-04 08:06 JST／前回比は 2026-12-03 集計との差。
 > 再集計: `.venv/bin/python scripts/insights_all.py`。推移の真実源は `history.jsonl`。
 
 ## サイト別サマリ
 
 | サイト | 到達 | いいね | コメント/返信 | 能動反応 | 未返信 | フォロワー |
 |---|---|---|---|---|---|---|
-| note | PV 800（+12） | 119（+6） | 18（+2） | — | **0** | — |
-| Threads | views 3811（+4） | 16（+0） | 2（+0） | 2（+0） | — | 1（+0） |
+| note | ⚠️ stats_error: <urlopen error [Errno 104] Connection reset by peer> | | | | | |
+| Threads | views 3812（+1） | 16（+0） | 2（+0） | 2（+0） | — | 1（+0） |
 | Instagram（手入力 2026-09-29） | None | None | None | — | — | None |
-
-**KPI（note 総PV）**: 基準 127 → 目標 380〜640／現在 **800**（目標下限まで残り 0）
-
-## note 記事別
-
-| PV | スキ | コメ | 未返信 | 記事 |
-|---|---|---|---|---|
-| 76 | 16 | 0 | 0 | [ひだまりこそだち をはじめます — 親子が並んで座る、ちいさな縁側のよ…](https://note.com/hidamari_sodachi/n/nafa8104b6f1f) |
-| 51 | 4 | 0 | 0 | [「抱っこしすぎ」と言われた夜に — 愛着理論から考える](https://note.com/hidamari_sodachi/n/n8ea1a555c23a) |
-| 44 | 7 | 0 | 0 | [つくる前に、声を聞かせてください — アンケートのお願い](https://note.com/hidamari_sodachi/n/n0e6db37bd948) |
-| 23 | 2 | 0 | 0 | [「甘やかしすぎ」と言われた日に — 過保護と過干渉のあいだ](https://note.com/hidamari_sodachi/n/ncce6a2e0fc40) |
-| 22 | 2 | 0 | 0 | [寝る前の流れが、毎晩ばらばらになっていたら？｜0〜5歳の眠りと、寝る前…](https://note.com/hidamari_sodachi/n/n64e1ceee1e0a) |
-| 20 | 3 | 0 | 0 | [「ちゃんと叱らないと」と言われたとき — ほめる・叱るのその先へ](https://note.com/hidamari_sodachi/n/n9a114e4ed4cd) |
-| 20 | 1 | 0 | 0 | [動画をやめられない夕方、どうしたらいい？｜1〜3歳の画面との付き合い方…](https://note.com/hidamari_sodachi/n/na91c5b17c903) |
-| 19 | 2 | 0 | 0 | [「イヤ！」が1日に何十回も続いたら？｜2歳のイヤイヤ期に、親が先に決め…](https://note.com/hidamari_sodachi/n/ne847661234d5) |
-| 19 | 2 | 0 | 0 | [「なんで？」と聞かれたら、すぐ答えたほうがいい？｜2〜5歳の「考える時…](https://note.com/hidamari_sodachi/n/n28140a057ff3) |
-| 19 | 1 | 0 | 0 | [テレビの音や大人の会話は、子どもの言葉になる？｜2歳ごろまでの語彙と話…](https://note.com/hidamari_sodachi/n/ne5d3102dc12b) |
-| 18 | 1 | 0 | 0 | [「早くしなさい」ばかり言っている気がして — 待つことと、放っておくこ…](https://note.com/hidamari_sodachi/n/nb3b6456a1085) |
-| 18 | 2 | 0 | 0 | [「先回りしすぎかな」と思った日に](https://note.com/hidamari_sodachi/n/nb2aa26393f6d) |
-| 18 | 0 | 0 | 0 | [子どもは楽しそうなのに、自分だけ疲れている日に](https://note.com/hidamari_sodachi/n/n3e7da1f53c4d) |
-| 17 | 2 | 0 | 0 | [「何も教えてあげてない」と思う日に](https://note.com/hidamari_sodachi/n/ne5af2727034c) |
-| 17 | 2 | 0 | 0 | [下の子を抱っこしていると、上の子がじっと見ていたら？｜4歳ごろのやきも…](https://note.com/hidamari_sodachi/n/ne2ec7f223e9c) |
-| 16 | 1 | 0 | 0 | [「どっちにする？」に、子どもが答えない日](https://note.com/hidamari_sodachi/n/n2d6032ff76d9) |
-| 16 | 5 | 0 | 0 | [赤ちゃん返りは、いつまで続く？｜上の子に渡せる3つの時間](https://note.com/hidamari_sodachi/n/n73cfc4e40e60) |
-| 16 | 2 | 1 | 0 | [絵本を読んでいるとき、子どもが「あっ！」と言ったら？｜1〜2歳の言葉を…](https://note.com/hidamari_sodachi/n/n688c18ac3d6d) |
-| 15 | 2 | 0 | 0 | [「わが家の子育て、どの風景に近い？」 — 8つのこそだちタイプ診断をつ…](https://note.com/hidamari_sodachi/n/n61ce78856346) |
-| 15 | 0 | 0 | 0 | [「昨日はいいって言ったのに」と言われた日に](https://note.com/hidamari_sodachi/n/n1368a4aa4ac2) |
-| 14 | 2 | 0 | 0 | [「放っておいてる」と思われたくない日に](https://note.com/hidamari_sodachi/n/n6c7cdb10ada1) |
-| 14 | 1 | 0 | 0 | [「ちょっと待って」とスマホを見てしまう日、どうしたらいい？｜5〜7歳の…](https://note.com/hidamari_sodachi/n/n7cc99925bdcd) |
-| 14 | 1 | 0 | 0 | [「ひと口だけ食べて」と言い続けた夕飯、どうしたらいい？｜1〜2歳の偏食…](https://note.com/hidamari_sodachi/n/n8dd4c1ff0213) |
-| 14 | 1 | 0 | 0 | [赤ちゃんにも「やさしさ」はあるの？｜10か月ごろの「やさしさの芽」の話](https://note.com/hidamari_sodachi/n/nf48fd7432e57) |
-| 14 | 0 | 0 | 0 | [まだ話せない赤ちゃんは、言葉の「音」をどう聞いている？｜1歳2か月ごろ…](https://note.com/hidamari_sodachi/n/nd1c0e6649d85) |
-| 13 | 3 | 0 | 0 | [抱っこをせがまなくなった日に](https://note.com/hidamari_sodachi/n/n0de5a2163a03) |
-| 13 | 3 | 0 | 0 | [「やさしい子に育ってほしい」と思ったら？｜1歳半ごろの「手伝いたい」を…](https://note.com/hidamari_sodachi/n/n20d7c820bb5b) |
-| 13 | 4 | 0 | 0 | [夕食のとき、子どもが「でね、」と話しはじめたら？｜4〜6歳の言葉と、会…](https://note.com/hidamari_sodachi/n/nc30569a2270b) |
-| 12 | 1 | 0 | 0 | [「もう次に行こうよ」と言いかけた日に](https://note.com/hidamari_sodachi/n/n45c1efca3fdb) |
-| 12 | 4 | 0 | 0 | [怒鳴ってしまった夜、どうしたらいい？｜幼い子と「ずれて、戻る」ための短…](https://note.com/hidamari_sodachi/n/necca0bdda3e0) |
-| 12 | 4 | 0 | 0 | [保育園の朝、「ママといたい」と泣かれたら？｜1〜4歳の行きしぶりと、見…](https://note.com/hidamari_sodachi/n/n86ed7e737d79) |
-| 12 | 4 | 0 | 0 | [子どもが積み木を積んで、こちらを見たら？｜1〜3歳のほめ言葉と、5年後…](https://note.com/hidamari_sodachi/n/n40be80c6f7b0) |
-| 12 | 0 | 0 | 0 | [「ものすごく上手！」と盛ってほめたくなったら？｜自信がなさそうな子への…](https://note.com/hidamari_sodachi/n/nb56a1f9ccc70) |
-| 11 | 3 | 0 | 0 | [「見て見て」と言われたとき、スマホを見ていたら？｜5歳未満の子と過ごす…](https://note.com/hidamari_sodachi/n/n2c6475079cfc) |
-| 11 | 2 | 0 | 0 | [夕食のあとに「おなかすいた」と言われたら？｜3〜8歳の夜の間食と画面の…](https://note.com/hidamari_sodachi/n/n6c22d69a7936) |
-| 10 | 2 | 0 | 0 | [叩きそうになった夕方、どうしたらいい？｜幼い子との毎日に「温かさ」を1…](https://note.com/hidamari_sodachi/n/n68b63bf82307) |
-| 10 | 5 | 0 | 0 | [夕飯を作るあいだ、動画をつけた日は？｜12歳以下の子の研究から考える、…](https://note.com/hidamari_sodachi/n/n6f260c65d1bf) |
-| 9 | 1 | 1 | 0 | [「すごいね」とほめるだけでいいの？｜自己肯定感を育てる、関わり方の3つ…](https://note.com/hidamari_sodachi/n/n10dc305f2aa1) |
-| 9 | 1 | 0 | 0 | [おむつ替えを、無言で急いで済ませてしまうときは？｜0〜2歳の世話の時間…](https://note.com/hidamari_sodachi/n/n6a83661d40e5) |
-| 9 | 1 | 0 | 0 | [「早くしなさい」を何度も言ってしまう朝、どうしたらいい？｜園に通う子と…](https://note.com/hidamari_sodachi/n/n811be616e503) |
-| 9 | 1 | 0 | 0 | [寝る前の動画をやめたら、子どもの眠りは変わる？｜1〜2歳の夜の過ごし方…](https://note.com/hidamari_sodachi/n/n2ab8af723dda) |
-| 9 | 2 | 0 | 0 | [「そんなことで泣かないの」と言いそうになったら？｜4〜5歳の気持ちに寄…](https://note.com/hidamari_sodachi/n/nfb46a3125272) |
-| 8 | 0 | 0 | 0 | [スーパーで泣き叫ぶ癇癪、これって普通？｜3〜5歳の癇癪の目安と、相談し…](https://note.com/hidamari_sodachi/n/n38a6639c3c61) |
-| 8 | 0 | 0 | 0 | [上の子にだけ、きつく当たってしまう日は？｜きょうだい育児で、叱り方の差…](https://note.com/hidamari_sodachi/n/nbb14deda8f78) |
-| 8 | 3 | 0 | 0 | [夜泣きは、いつまで続くの？｜0〜2歳の「夜中に起きる回数」と、ふつうの…](https://note.com/hidamari_sodachi/n/n26a4831625f6) |
-| 7 | 0 | 0 | 0 | [「まだ歩かないけど、大丈夫?」と気になる日に — 急かさない、でも妨げ…](https://note.com/hidamari_sodachi/n/nfceb954b7975) |
-| 7 | 2 | 0 | 0 | [「じぶんでやる！」と言われたら、どうする？｜2〜3歳と家で始める、教具…](https://note.com/hidamari_sodachi/n/n43c5f88c80a7) |
-| 7 | 4 | 1 | 0 | [「子どものために、もっとやらなきゃ」と思ったら？｜就学前の子育てで、自…](https://note.com/hidamari_sodachi/n/n19d24caf0d12) |
-| 6 | 1 | 0 | 0 | [「どんな子に育ってほしい？」と聞かれて、すぐ答えられなかったら？｜幼い…](https://note.com/hidamari_sodachi/n/n729e7568b503) |
-| 5 | 3 | 1 | 0 | [同じ月齢の子が、もう歩いていたら？｜1歳前後の「歩き始め」の幅と、比べ…](https://note.com/hidamari_sodachi/n/ne44dd1617288) |
-| 4 | 2 | 0 | 0 | [モンテッソーリは教具がなくてもできる — 「買わなきゃ」と疲れた日に](https://note.com/hidamari_sodachi/n/nebe3fdd73488) |
-| 4 | 0 | 0 | 0 | [「何回言ったらわかるの」が口ぐせになった日 — 「ダメ」をことばにし直す](https://note.com/hidamari_sodachi/n/n14b031f094b9) |
-| 1 | 1 | 0 | 0 | [「もっと話しかけなきゃ」と焦る日は？｜1〜3歳の言葉を育む、話しかけの…](https://note.com/hidamari_sodachi/n/neab01411fd66) |
 
 ## Threads 投稿別
 
@@ -135,19 +75,11 @@ related: [[this_week]] [[backlog]] [[posting_schedule]]
 | 2026-11-24 | 30 | 0 | 0 | 0 | 0 | 0 | 寝かしつけ（自責・「もう寝て」と言ったら息子が息を止めた夜… |
 | 2026-11-26 | 21 | 1 | 0 | 0 | 0 | 0 | うまくいった接し方⑧（「あーん」をやめてスプーンを置いたら… |
 | 2026-11-28 | 7 | 0 | 0 | 0 | 0 | 0 | きょうだいの小さな場面（泣く弟にお兄ちゃんがぬいぐるみを持… |
-| 2026-11-30 | 59 | 0 | 0 | 0 | 0 | 0 | 雨の日の帰り道（自責・水たまりの前で「だめ」と言った・TH… |
+| 2026-11-30 | 60 | 0 | 0 | 0 | 0 | 0 | 雨の日の帰り道（自責・水たまりの前で「だめ」と言った・TH… |
 | 2026-12-02 | 13 | 0 | 0 | 0 | 0 | 0 | 保育園の朝の玄関（「早く」と言ってしまい、靴をはく息子が手… |
 
 ## コメント・返信（他者分・新しい順）
 
-- **note** 2026-11-30 @hidenaga08（年収450万、品川区在住、子ども3人のパパ） → 「「子どものために、もっとやらなきゃ」と思ったら…」
-  > 675人の母親だけを対象にしている、という注記に救われました。うちは4歳と1歳、来春3人目で、自分が全部やらなきゃと思いがちです。「絵本のときだけしっかり向き合う」を今夜の寝る前に決めてみます。
-- **note** 2026-11-30 @raimu_100（renren） → 「絵本を読んでいるとき、子どもが「あっ！」と言っ…」
-  > 会話の一つ一つが尊いですよね♡ まだひらめきや考え方を知らない子供に問うことで色んな発想を教えるきっかけになるんだな〜と想うと些細な会話もものすごく重要で♡かつ尊さをものすごく感じてほっこりなりました♡(^^)
-- **note** 2026-11-15 @goburin52（BIRTHDAY｜生まれ変わる習慣） → 「「すごいね」とほめるだけでいいの？｜自己肯定感…」
-  > 「昨日のその子と比べる」という視点が心に残りました。565人の研究から導かれた3つの関わり方、今日からひとつずつ意識してみます。
-- **note** 2026-10-27 @vivid_auklet1811（せがせがお） → 「同じ月齢の子が、もう歩いていたら？｜1歳前後の…」
-  > 突然失礼します。 大丈夫です。心配しなくても、ピアノでも学力でも、必ず正規分布に収まりますから。 それよりも、頬擦りして、かわいい、かわいいする事が先です。 差し出がましいですが、ここに書ききれないので、 私もnoteに「公文式は意味ない…
 - **Threads** 2026-06-26 @chobi619 → 寝かしつけ・なかなか寝ない（痛みテーマ tes…
   > 早く寝て欲しくて布団に連れていくもはしゃがれると滅入りますよね🥺🥺うちも最近そんな感じで早く寝てよーーーってイライラしちゃいます(;_;)
 
@@ -155,7 +87,6 @@ related: [[this_week]] [[backlog]] [[posting_schedule]]
 
 | 集計日 | note PV | note スキ | note コメ | Threads views | Threads 能動 | フォロワー |
 |---|---|---|---|---|---|---|
-| 2026-11-04 | 469 | 74 | 10 | 3291 | 2 | 3 |
 | 2026-11-05 | 472 | 77 | 10 | 3293 | 2 | 3 |
 | 2026-11-08 | 492 | 78 | 10 | 3357 | 2 | 1 |
 | 2026-11-09 | 500 | 79 | 10 | 3357 | 2 | 1 |
@@ -167,3 +98,4 @@ related: [[this_week]] [[backlog]] [[posting_schedule]]
 | 2026-12-01 | 781 | 111 | 16 | 3796 | 2 | 1 |
 | 2026-12-02 | 788 | 113 | 16 | 3807 | 2 | 1 |
 | 2026-12-03 | 800 | 119 | 18 | 3811 | 2 | 1 |
+| 2026-12-04 | — | — | — | 3812 | 2 | 1 |

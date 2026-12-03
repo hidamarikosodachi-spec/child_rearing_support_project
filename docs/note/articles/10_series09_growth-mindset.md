@@ -3,12 +3,16 @@ title: "「すごいね」と言いすぎかな、と思ったら？｜幼児へ
 title_before_2026_11_30: "「すごいね」って言いすぎかな、と思った日に — ほめ方の向きを変える"
 slug: 10_series09_growth-mindset
 story_title: "すごいねの言いすぎ？｜一言足すほめ方"
+story_hook: "「すごいね」のあとに、｜「どうやったの？」と聞いてみる"
 type: note_article
 article_no: 10
 series: "となりの考え方 — 子育ての理論を、親のことばに"
 series_no: 9
 category: series
-status: ceo_approved
+status: published
+note_draft_key: ndf958502a76b
+published: 2026-12-04
+published_url: https://note.com/hidamari_sodachi/n/ndf958502a76b
 ceo_review_required: false
 ceo_reviewed: 2026-06-17
 created: 2026-06-17
@@ -128,7 +132,7 @@ tags: [子育て, 育児, ひだまりこそだち, となりの考え方, 成�
 
 C. ドゥエック (2016).『マインドセット「やればできる！」の研究』草思社.
 
-Mueller & Dweck (1998)（頭のよさをほめる・努力をほめるを分けた実験。2026-11-30 OpenAlex の抄録で照合：対象は小学5年生・6つの研究）、Gunderson ら (2013)、Haimovitz & Dweck (2016)、Sisk ら (2018)、Macnamara & Burgoyne (2023) を参照しています。
+Mueller & Dweck (1998)（頭のよさをほめる・努力をほめるを分けた実験。対象は小学5年生・6つの研究）、Gunderson ら (2013)、Haimovitz & Dweck (2016)、Sisk ら (2018)、Macnamara & Burgoyne (2023) を参照しています。
 
 ---
 

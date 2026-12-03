@@ -111,6 +111,21 @@ def _comment_text(node: Any) -> str:
 
 
 def _verify_posted(ctx, url: str, comment: str, reply_to: bool = False) -> bool:
+    # 取得が接続切れで落ちると「未反映」と誤判定する（2026-12-04 に、付いていた返信を
+    # 未反映と記録した）。取得の例外は4回まで試し、それでも取れなければ例外を上げる
+    # ＝「未反映」とは言わない。再送の前に、必ずスレッドを API で見る。
+    import time
+    last: Exception | None = None
+    for attempt in range(4):
+        try:
+            return _verify_posted_once(ctx, url, comment, reply_to)
+        except Exception as e:  # noqa: BLE001
+            last = e
+            time.sleep(3 + attempt * 2)
+    raise RuntimeError(f"反映確認の取得に失敗（投稿されたかは不明・再送の前に API で確認する）: {last}")
+
+
+def _verify_posted_once(ctx, url: str, comment: str, reply_to: bool = False) -> bool:
     """投稿が実際に反映されたかを API で確認する。
 
     送信ボタンを押せても POST が失敗していることがあり（2026-09-26 に実際に発生し、
@@ -144,7 +159,7 @@ def _verify_posted(ctx, url: str, comment: str, reply_to: bool = False) -> bool:
                     if head and head in _comment_text(rep.get("comment")):
                         return True
     except Exception:  # noqa: BLE001
-        return False
+        raise
     return False
 
 

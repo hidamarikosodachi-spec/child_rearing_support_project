@@ -110,8 +110,10 @@ def from_article(path: str) -> dict:
     title = g("story_title") or re.search(r"^# (.+)$", body, re.M).group(1).strip()
     # 冒頭の引用ブロックのうち、診断への導線（リンク入りの定型文）は飛ばす
     # （2026-10-14 たき火回で「この記事は、[わが家の…](https://…)」がそのまま画像に出た）
-    hook = ""
-    for block in re.findall(r"(?:^> .*\n?)+", body, re.M):
+    # story_hook があればそれを使う（「｜」で改行）。型 v3 の最初の引用が
+    # 「できない」／↓／「まだできない」の3行で、冒頭2行だけ出て途切れた（2026-12-04）
+    hook = g("story_hook")
+    for block in ([] if hook else re.findall(r"(?:^> .*\n?)+", body, re.M)):
         lines = [x[2:].strip() for x in block.strip().splitlines()]
         if any("](" in x or "この記事は" in x for x in lines):
             continue
