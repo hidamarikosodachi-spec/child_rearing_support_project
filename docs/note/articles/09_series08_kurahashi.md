@@ -8,7 +8,10 @@ article_no: 9
 series: "となりの考え方 — 子育ての理論を、親のことばに"
 series_no: 8
 category: series
-status: ceo_approved
+status: published
+note_draft_key: n4ffec90b92d9
+published: 2026-12-03
+published_url: https://note.com/hidamari_sodachi/n/n4ffec90b92d9
 ceo_review_required: false
 ceo_reviewed: 2026-06-17
 created: 2026-06-17

@@ -50,9 +50,21 @@ def _cookie() -> str:
 
 
 def _get(url: str) -> Any:
+    # 接続が切られる日がある（2026-12-03）。反映確認の取得失敗で「フォローしたのに未記録」に
+    # なったため、4回まで試す。
+    import time
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Cookie": _cookie()})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return json.load(r)
+    last: Exception | None = None
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                return json.load(r)
+        except urllib.error.HTTPError:
+            raise
+        except OSError as e:
+            last = e
+            time.sleep(2 + attempt * 2)
+    raise last  # type: ignore[misc]
 
 
 def _creator(urlname: str) -> dict[str, Any]:

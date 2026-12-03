@@ -43,9 +43,21 @@ def _text(node) -> str:
 
 
 def _get(url: str) -> dict:
+    # 接続が切られる日がある（2026-12-03 は4割が Connection reset）。
+    # 取得失敗は「要返信」に数えられてしまうので、4回まで試す。
+    import time
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=25) as r:
-        return json.loads(r.read().decode())
+    last: Exception | None = None
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=25) as r:
+                return json.loads(r.read().decode())
+        except urllib.error.HTTPError:
+            raise
+        except (OSError, urllib.error.URLError) as e:
+            last = e
+            time.sleep(2 + attempt * 2)
+    raise last  # type: ignore[misc]
 
 
 def _comments(key: str) -> list[dict]:
