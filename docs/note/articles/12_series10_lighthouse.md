@@ -9,7 +9,10 @@ series: "となりの考え方 — 子育ての理論を、親のことばに"
 series_no: 10
 category: series
 matcher_type: lighthouse
-status: ceo_approved  # 2026-11-30 note 上に無いことを確認（404・削除済み）。型 v2 に書き直したので、新規の記事として出し直す在庫
+status: published
+note_draft_key: n6b5a88009319
+published: 2026-12-06
+published_url: https://note.com/hidamari_sodachi/n/n6b5a88009319
 published_before_delete: 2026-09-26
 published_url_before_delete: https://note.com/hidamari_sodachi/n/nb2aa26393f6d
 ceo_review_required: false

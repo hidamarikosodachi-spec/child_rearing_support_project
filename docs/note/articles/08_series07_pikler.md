@@ -2,13 +2,17 @@
 title: "同じ月齢の子がもう立っているのを見たら？｜0〜1歳ごろの動きを、急かさず見守るヒント"
 title_before_2026_11_30: "「まだ歩かないけど、大丈夫?」と気になる日に — 急かさない、でも妨げない"
 slug: 08_series07_pikler
-story_title: "まだ歩かないが気になる日｜急かさず見守る"
+story_title: "同じ月齢の子が｜もう立っていたら"
+story_hook: "おむつ替えの前に、｜「いま替えるね」と一言かけてみる"
 type: note_article
 article_no: 8
 series: "となりの考え方 — 子育ての理論を、親のことばに"
 series_no: 7
 category: series
-status: ceo_approved  # 2026-11-30 note 上に無いことを確認（404・削除済み）。型 v2 に書き直したので、新規の記事として出し直す在庫
+status: published
+note_draft_key: n43394c2b82b4
+published: 2026-12-06
+published_url: https://note.com/hidamari_sodachi/n/n43394c2b82b4
 published_before_delete: 2026-09-25
 published_url_before_delete: https://note.com/hidamari_sodachi/n/nfceb954b7975
 ceo_review_required: false
