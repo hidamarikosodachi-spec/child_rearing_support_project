@@ -1,6 +1,6 @@
 ---
 tags: [note, profile, growth]
-status: draft
+status: active
 date: 2026-12-06
 related: [[profile_v0]] [[monetization_strategy_v1]] [[template_v3]]
 ---
@@ -147,3 +147,15 @@ note は1記事を複数のマガジンに入れられる。最初は3つに絞�
 - B：`docs/note/articles/` に記事ファイルを作り、`note_article_draft.py` → 公開 → note の「プロフィールに固定」。
 - C：マガジンを3つ作り、公開済みの記事を入れる。以後、公開の手順に「マガジンに入れる」を足す。
 - 判定：反映から2週間、フォロワーの増え方（いまは1日 +1〜2）と、固定記事の PV・スキを見る。
+
+## 反映の記録（2026-12-06・オーナー OK「案1で OK、A・B・C も反映」）
+
+- **A プロフィール文**：設定画面で差し替え、API で反映を確認（129字）。
+- **B 固定記事**：`docs/note/articles/64_guide_hajimete.md` → https://note.com/hidamari_sodachi/n/ne295c0b0009e 。「書いているのは」は案1。**クリエイターページに固定**し、**プロフィールとして表示**（メニューの「プロフィール」タブ）にも設定。
+- **C マガジン**（無料・公開）：
+  - 研究から、今日の子育てヒント `m217867036a8b`（31本：22〜29・31・32・34〜52・54・55）
+  - となりの考え方 `md695ddc50754`（7本：08・09・10・20・21・30・33）
+  - こそだちタイプ別の記事 `md2730aaf4983`（1本：12。13〜19 は公開のたびに入れる）
+- **これからの手順**：note を公開したら `scripts/note_magazine.py add --magazine <key> <article.md> --commit` でマガジンに入れる（研究は m2178…、考え方は md695…、タイプ別は md273…）。固定記事の一覧は月に1回見直す（次は 2027-01-06 ごろ）。
+- **判定（12/20）**：基準は 12/6 朝のフォロワー 20（直近は1日 +1〜2）・PV 1日 10〜20。固定記事の PV・スキ、フォロワーの増え方を見る。
+- 操作の仕組み（調べ直さないために）：固定＝`POST /api/v2/creators/hidamari_sodachi/pinned_contents`／プロフィール表示＝`POST …/custom_menus/profile`／プロフィール文＝`PUT /api/v2/creators/hidamari_sodachi`／マガジン作成＝`POST /api/v1/my/magazines`／記事を入れる＝`POST /api/v3/magazines/{key}/notes`。固定・プロフィール表示は記事ページの「…」メニューから（確認ダイアログの OK が要る）。
