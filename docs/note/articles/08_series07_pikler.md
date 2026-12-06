@@ -121,7 +121,9 @@ tags: [子育て, 育児, ひだまりこそだち, となりの考え方, ピ�
 
 **参考文献**
 
-Pikler, E. (1969). 乳児の運動発達に関する縦断観察.
+Pikler, E. (1968). Some contributions to the study of the gross motor development of children. The Journal of Genetic Psychology, 113(1), 27-39.
+
+https://doi.org/10.1080/00221325.1968.10533806
 
 ピクラーさんの観察と整合する研究として、Madigan (2024) のメタ分析、Bakermans-Kranenburg (2003)、遠藤利彦 (2017) の整理を参照しています。
 
