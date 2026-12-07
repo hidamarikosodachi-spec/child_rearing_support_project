@@ -46,6 +46,7 @@ related: [[backlog]] [[posting_schedule]] [[kgi_kpi_pdca_v1]] [[pdca_log]] [[mon
 - 物語型の自動投稿は、承認済みの 12/6・12/8 の2本で終わり。新しい物語型は書かない。
 - 12/9 からは **その日の note の告知だけ**。note を公開したときに `docs/drafts/threads/その日.md`（`approved: true`）を書いて push し、12:00 の自動投稿に乗せる。正午を過ぎて公開した日は `post_threads.py --commit` で出す。note を出さなかった日は Threads も出さない。
 - 告知の書き方：記事の「今日の子育てヒント」を1つと、どの研究・考え方の話か。リンクは返信に入れる（`threads_reply_link.py`）。
+- **目標（12/7 オーナー確認）**：Threads の「1投稿 1,000 views」は追わない。役割は note への送客（「少しでも note にいってくれれば」）。見るのは views ではなく note に人が来たかどうか。測り方は 12/9 の最初の告知までに確かめる。
 
 ## 今週中にやること（日付なし・優先順）
 
