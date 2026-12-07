@@ -9,7 +9,10 @@ series: "となりの考え方 — 子育ての理論を、親のことばに"
 series_no: 11
 category: series
 matcher_type: engawa
-status: ceo_approved  # 2026-11-30 note 上に無いことを確認（404・削除済み）。型 v2 に書き直したので、新規の記事として出し直す在庫
+status: published
+note_draft_key: ne1b87f861f2b
+published: 2026-12-07
+published_url: https://note.com/hidamari_sodachi/n/ne1b87f861f2b
 published_before_delete: 2026-09-29
 published_url_before_delete: https://note.com/hidamari_sodachi/n/n0de5a2163a03
 ceo_review_required: false
