@@ -17,9 +17,12 @@ export async function onRequestGet({ params, request, env, waitUntil }) {
   }
   const url = new URL(request.url);
   const src = (url.searchParams.get("s") || "").replace(/[^a-z0-9_-]/gi, "").slice(0, 20) || null;
-  const mobile = /Mobi|Android|iPhone/i.test(request.headers.get("User-Agent") || "") ? 1 : 0;
+  const ua = request.headers.get("User-Agent") || "";
+  const mobile = /Mobi|Android|iPhone/i.test(ua) ? 1 : 0;
+  // SNS のリンクプレビュー取得や検索の巡回は人ではないので数えない（2026-12-08・Threads の告知に使う前に追加）
+  const bot = /bot|crawl|spider|facebookexternalhit|meta-external|preview|curl|python|headless/i.test(ua);
   try {
-    waitUntil(env.DB.prepare("INSERT INTO clicks (note_key, src, ua_mobile) VALUES (?1, ?2, ?3)")
+    if (!bot) waitUntil(env.DB.prepare("INSERT INTO clicks (note_key, src, ua_mobile) VALUES (?1, ?2, ?3)")
       .bind(key, src, mobile).run().catch(() => {}));
   } catch { /* 記録できなくても転送する */ }
   return Response.redirect(NOTE + key, 302);

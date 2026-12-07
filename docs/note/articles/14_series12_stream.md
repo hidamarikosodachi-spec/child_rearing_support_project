@@ -2,14 +2,18 @@
 title: "子どもは楽しそうなのに、自分だけ疲れているときは？｜幼い子と遊ぶ毎日に、「動かさない時間」を1つ決めるヒント"
 title_before_2026_11_30: "子どもは楽しそうなのに、自分だけ疲れている日に"
 slug: 14_series12_stream
-story_title: "自分だけ疲れている日｜動かさない時間を1つ"
+story_title: "子どもは楽しそうなのに｜自分だけ疲れている日"
+story_hook: "寝る時間か夕飯の時間、｜動かさない時間を1つ決めてみる"
 type: note_article
 article_no: 14
 series: "となりの考え方 — 子育ての理論を、親のことばに"
 series_no: 12
 category: series
 matcher_type: stream
-status: ceo_approved  # 2026-11-30 note 上に無いことを確認（404・削除済み）。型 v2 に書き直したので、新規の記事として出し直す在庫
+status: published
+note_draft_key: nddee6b32125b
+published: 2026-12-08
+published_url: https://note.com/hidamari_sodachi/n/nddee6b32125b
 published_before_delete: 2026-10-01
 published_url_before_delete: https://note.com/hidamari_sodachi/n/n3e7da1f53c4d
 ceo_review_required: false
