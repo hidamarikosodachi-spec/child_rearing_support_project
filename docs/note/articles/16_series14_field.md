@@ -2,14 +2,18 @@
 title: "「何も教えてあげてない」と思ったら？｜幼い子の環境を整えるパパ・ママへ、モンテッソーリの考え方からのヒント"
 title_before_2026_11_30: "「何も教えてあげてない」と思う日に"
 slug: 16_series14_field
-story_title: "「何も教えてない」と思う日｜整えることも関わり"
+story_title: "「何も教えてない」｜と思う日"
+story_hook: "1日に一度だけ、｜「さっきの、見てたよ」と言ってみる"
 type: note_article
 article_no: 16
 series: "となりの考え方 — 子育ての理論を、親のことばに"
 series_no: 14
 category: series
 matcher_type: field
-status: ceo_approved  # 2026-11-30 note 上に無いことを確認（404・削除済み）。型 v2 に書き直したので、新規の記事として出し直す在庫
+status: published
+note_draft_key: n75f8a38fc04b
+published: 2026-12-09
+published_url: https://note.com/hidamari_sodachi/n/n75f8a38fc04b
 ceo_review_required: false
 ceo_reviewed: 2026-10-02
 created: 2026-10-02
