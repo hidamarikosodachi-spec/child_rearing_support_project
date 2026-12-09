@@ -2,14 +2,18 @@
 title: "「どっちにする？」に答えてくれない朝は？｜幼い子が選べない日の、声かけのヒント"
 title_before_2026_11_30: "「どっちにする？」に、子どもが答えない日"
 slug: 17_series15_bookshelf
-story_title: "「どっちにする？」に答えない朝｜先に気分をきく"
+story_title: "「どっちにする？」に｜答えてくれない朝"
+story_hook: "「どっちにする？」の前に、｜「今日はどんな気分？」ときいてみる"
 type: note_article
 article_no: 17
 series: "となりの考え方 — 子育ての理論を、親のことばに"
 series_no: 15
 category: series
 matcher_type: bookshelf
-status: ceo_approved  # 2026-11-30 note 上に無いことを確認（404・削除済み）。型 v2 に書き直したので、新規の記事として出し直す在庫
+status: published
+note_draft_key: n0d890915812e
+published: 2026-12-10
+published_url: https://note.com/hidamari_sodachi/n/n0d890915812e
 ceo_review_required: false
 ceo_reviewed: 2026-10-05
 created: 2026-10-05
