@@ -2,14 +2,18 @@
 title: "「昨日はいいって言ったのに」と言われたら？｜幼い子に、理由をひとこと伝えるヒント"
 title_before_2026_11_30: "「昨日はいいって言ったのに」と言われた日に"
 slug: 18_series16_bonfire
-story_title: "「昨日はいいって言ったのに」｜理由をひとこと添える"
+story_title: "「昨日はいいって｜言ったのに」"
+story_hook: "「だめ」のあとに、｜理由をひとつ足してみる"
 type: note_article
 article_no: 18
 series: "となりの考え方 — 子育ての理論を、親のことばに"
 series_no: 16
 category: series
 matcher_type: bonfire
-status: ceo_approved  # 2026-11-30 note 上に無いことを確認（404・削除済み）。型 v2 に書き直したので、新規の記事として出し直す在庫
+status: published
+note_draft_key: n395361cadcd1
+published: 2026-12-11
+published_url: https://note.com/hidamari_sodachi/n/n395361cadcd1
 ceo_review_required: false
 ceo_reviewed: 2026-10-14
 created: 2026-10-14
