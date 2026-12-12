@@ -2,14 +2,18 @@
 title: "「もう次に行こうよ」と言いたくなったら？｜幼い子が立ち止まる時間と、「どうやったの？」の声かけ"
 title_before_2026_11_30: "「もう次に行こうよ」と言いかけた日に"
 slug: 19_series17_trail
-story_title: "「もう次に行こうよ」の前に｜「どうやったの？」ときく"
+story_title: "「もう次に行こうよ」と｜言いたくなったら"
+story_hook: "「すごいね」の代わりに、｜「どうやったの？」ときいてみる"
 type: note_article
 article_no: 19
 series: "となりの考え方 — 子育ての理論を、親のことばに"
 series_no: 17
 category: series
 matcher_type: trail
-status: ceo_approved  # 2026-11-30 note 上に無いことを確認（404・削除済み）。型 v2 に書き直したので、新規の記事として出し直す在庫
+status: published
+note_draft_key: n4cd28fdcedf6
+published: 2026-12-12
+published_url: https://note.com/hidamari_sodachi/n/n4cd28fdcedf6
 ceo_review_required: false
 ceo_reviewed: 2026-10-14
 created: 2026-10-14
