@@ -2,7 +2,7 @@
 tags: [tasks, weekly, operations]
 status: active
 week: 2026-12-14 〜 2026-12-20
-updated: 2026-12-11
+updated: 2026-12-12
 updated_by: メインClaude（CEO）
 related: [[backlog]] [[posting_schedule]] [[kgi_kpi_pdca_v1]] [[pdca_log]] [[monetization_strategy_v1]]
 ---
@@ -23,8 +23,8 @@ related: [[backlog]] [[posting_schedule]] [[kgi_kpi_pdca_v1]] [[pdca_log]] [[mon
 
 | 日 | note | フォロー | Threads | そのほか |
 |---|---|---|---|---|
-| 土 12/12 | ⬜ 19 「もう次に行こうよ」 | ⬜ | 📣 その日の note の告知（朝に手動） | |
-| 日 12/13 | ⬜ 15 「放っておいてる」 | ⬜ | 📣 その日の note の告知 | **判定：フォローを続けるか**／接触コメント3 |
+| 土 12/12 | ✅ 19 「もう次に行こうよ」（n4cd28fdcedf6） | ✅ 5/5 | ✅ 告知（手動） | IG ストーリー✅・マガジン✅／Threads の感想に返信1 |
+| 日 12/13 | ⬜ 15 「放っておいてる」 | ⬜ | 📣 その日の note の告知（下書きあり） | **判定：フォローを続けるか**／接触コメント3 |
 
 ## 来週の予定（私が回す）
 
