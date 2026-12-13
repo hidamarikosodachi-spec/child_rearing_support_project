@@ -2,7 +2,7 @@
 tags: [tasks, weekly, operations]
 status: active
 week: 2026-12-14 〜 2026-12-20
-updated: 2026-12-13
+updated: 2026-12-14
 updated_by: メインClaude（CEO）
 related: [[backlog]] [[posting_schedule]] [[kgi_kpi_pdca_v1]] [[pdca_log]] [[monetization_strategy_v1]]
 ---
@@ -30,7 +30,7 @@ related: [[backlog]] [[posting_schedule]] [[kgi_kpi_pdca_v1]] [[pdca_log]] [[mon
 
 | 日 | note（型 v3・1日1本） | フォロー（1日5人） | Threads（朝に手動） | そのほか |
 |---|---|---|---|---|
-| 月 12/14 | ⬜ 57 「やってない」と言ったら（Evans & Lee 2013） | ⬜ | 📣 | **判定：型 v3 の前後で PV／日・フォロワー・スキ率**／見出し画像を作る |
+| 月 12/14 | ✅ 57 「やってない」と言ったら（ndc456efe372f） | ✅ 5/5 | ✅ 告知（手動） | 見出し画像✅・マガジン（研究・32本）✅／**判定：型 v3 は続ける（PV／日 約11→約15。型だけの効果は切り分けられない）** |
 | 火 12/15 | ⬜ 59 「もうおむつ外れたよ」（Blum 2003） | ⬜ | 📣 | 接触コメント3／サイト記事の予約 7本 |
 | 水 12/16 | ⬜ 58 電話が鳴ったら（Reed 2017） | ⬜ | 📣 | |
 | 木 12/17 | ⬜ 60 ビンのふた（Leonard 2017） | ⬜ | 📣 | 接触コメント3 |
