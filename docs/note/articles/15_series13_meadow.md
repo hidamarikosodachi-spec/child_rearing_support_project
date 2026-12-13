@@ -2,22 +2,26 @@
 title: "「放っておいてる」と思われた気がしたら？｜幼い子を見守るパパ・ママへ、止める線を1本決めるヒント"
 title_before_2026_11_30: "「放っておいてる」と思われたくない日に"
 slug: 15_series13_meadow
-story_title: "「放っておいてる」と思われた日｜止める線を1本だけ"
+story_title: "「放っておいてる」と｜思われた気がしたら"
 type: note_article
 article_no: 15
 series: "となりの考え方 — 子育ての理論を、親のことばに"
 series_no: 13
 category: series
 matcher_type: meadow
-status: ceo_approved  # 2026-11-30 note 上に無いことを確認（404・削除済み）。型 v2 に書き直したので、新規の記事として出し直す在庫
+status: published
 ceo_review_required: false
 ceo_reviewed: 2026-10-01
 created: 2026-10-01
+note_draft_key: ne8fd82f54bf2
+published: 2026-12-13
+published_url: https://note.com/hidamari_sodachi/n/ne8fd82f54bf2
+story_hook: "「ここだけは止める」線を｜1本だけ、言葉にしてみる"
 note_deleted_key: n6c7cdb10ada1
 published_before_delete: 2026-10-04
 published_url_before_delete: https://note.com/hidamari_sodachi/n/n6c7cdb10ada1
 author: メインClaude（CEO・タイプ別連載の第4弾）
-note_tags: [子育て, 育児, 子育ての悩み, 子どもの成長記録, 育児の悩み, 見守る子育て, 自主性, 子育て診断]  # お題タグは2個まで（note 仕様）
+note_tags: [子育て, 育児, 子育ての悩み, 子どもの成長記録, 育児の悩み, 見守る子育て, 自主性, 子育て診断]
 eyecatch_title: "「放っておいてる」と|思われた気がしたら"
 eyecatch_tag: "考え方｜ピクラー"
 eyecatch_scene: "日本の公園の午後。3歳くらいの子どもが砂場にしゃがんで砂の山を作っていて、奥にすべり台が見える。母親は少し離れたベンチに座り、手を出さずに子どものほうを穏やかに見ている。ベンチには水筒と小さなリュックが置いてある。 親と子は、どちらも画面の右半分か上半分に、全身が見えるように描く。画面の左下は床や地面だけにして、人物を置かない。"

@@ -107,7 +107,7 @@ def load(article: Path) -> tuple[str, str, list[str], Path | None]:
     title = m.group(1).strip()
     body = body[m.end():].split("\n## ドラフトメモ")[0].split(BODY_END)[0].rstrip()
 
-    tm = re.search(r"^note_tags: \[(.+)\]$", fm, re.M) or re.search(r"^tags: \[(.+)\]$", fm, re.M)
+    tm = re.search(r"^note_tags: \[(.+?)\]\s*(?:#.*)?$", fm, re.M) or re.search(r"^tags: \[(.+?)\]\s*(?:#.*)?$", fm, re.M)
     tags = [t.strip() for t in tm.group(1).split(",")][:9] if tm else []
     sm = re.search(r"^slug: (.+)$", fm, re.M)
     thumb = ROOT / "assets/thumbnails" / f"{sm.group(1).strip()}.png" if sm else None
