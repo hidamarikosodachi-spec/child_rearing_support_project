@@ -8,10 +8,13 @@ series: "研究（毎日1本）"
 category: research
 genre: G4
 tone: T2
-status: ceo_approved
+status: published
 ceo_review_required: false
 ceo_reviewed: 2026-11-30
 created: 2026-11-30
+note_draft_key: ndc456efe372f
+published: 2026-12-14
+published_url: https://note.com/hidamari_sodachi/n/ndc456efe372f
 author: サブエージェント起草（研究（毎日1本）・型 v2）
 note_tags: [子育ての悩み, 子育て, 育児, うそ, 2歳, 3歳, イヤイヤ期, 育児のヒント, 子育て研究]
 eyecatch_title: "子どもが「やってない」と|言ったら？"
