@@ -3,72 +3,89 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ひだまりこそだち — 子育ての考え方を、親のことばに</title>
-<meta name="description" content="0〜6歳の子と過ごす人のための、ちいさなメディア。子育ての考え方を「正解」としてではなく、となりに並べて読めるように書いています。">
+<title>0〜6歳の子育ての読みものとタイプ診断 | ひだまりこそだち</title>
+<meta name="description" content="0〜6歳の子と過ごす人のための、ちいさな読みものの部屋です。困っていることから、2〜3分で読めます。">
 <link rel="canonical" href="https://hidamari-kosodachi.com/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ひだまりこそだち — 子育ての考え方を、親のことばに">
-<meta property="og:description" content="0〜6歳の子と過ごす人のための、ちいさなメディア。">
+<meta property="og:title" content="子育ての考え方を、親のことばに | ひだまりこそだち">
+<meta property="og:description" content="0〜6歳の子と過ごす人のための、ちいさな読みものの部屋です。困っていることから、2〜3分で読めます。">
 <meta property="og:url" content="https://hidamari-kosodachi.com/">
 <meta property="og:image" content="https://hidamari-kosodachi.com/og/matcher.png">
-<meta property="og:site_name" content="ひだまりこそだち">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/matcher/logo.svg">
 <link rel="stylesheet" href="/matcher/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&display=swap">
+<link rel="stylesheet" href="/kosodachi/site.css">
 </head>
-<body>
+<body class="yomi">
 <div class="wrap">
-  <header class="site" style="padding-top:34px">
-    <img src="/matcher/logo.svg" alt="" style="width:56px;height:56px">
-    <span class="name" style="font-size:1.15rem">ひだまりこそだち</span>
+  <header class="top">
+    <a class="brand" href="/"><img src="/matcher/logo.svg" alt="">ひだまりこそだち</a>
+    <nav><a href="/kosodachi/">読みもの</a><a href="/matcher/">タイプ診断</a><a href="/soudan/">相談先</a></nav>
   </header>
-
-  <h1>子育ての考え方を、<br>親のことばに</h1>
-  <p class="lead">
-    0〜6歳の子と過ごす人のための、ちいさなメディアです。<br>
-    教育や発達の考え方を「正解」としてではなく、となりに並べて読めるように書いています。
-  </p>
-
-  <div class="card">
-    <p style="margin-bottom:6px"><b>わが家のこそだちタイプ診断</b></p>
-    <p class="note">18問・約3分。お名前もメールアドレスも必要ありません。<br>
-      子育てのかたちを、8つの風景にしてお返しします。</p>
-    <a class="btn" href="/matcher/">診断をはじめる</a>
-    <a class="btn sub" href="/matcher/types" style="margin-top:10px">先に8つのタイプを見る</a>
+  <h1>子育ての考え方を、親のことばに</h1>
+  <p class="lead">0〜6歳の子と過ごす人のための、ちいさな読みものの部屋です。困っていることから、2〜3分で読めます。</p>
+  <img class="hero-img" src="/kosodachi/img/hero.jpg" alt="" width="1200" height="675">
+  <div class="search"><input id="q" type="search" placeholder="困っていることを入れる（例：寝ない）" aria-label="読みものをさがす" autocomplete="off"></div>
+  <div class="chips"><button type="button" data-q="寝ない">寝ない</button><button type="button" data-q="イヤイヤ">イヤイヤ</button><button type="button" data-q="ごはん">ごはん</button><button type="button" data-q="朝">朝</button><button type="button" data-q="イライラ">イライラ</button><button type="button" data-q="保育園">保育園</button><button type="button" data-q="きょうだい">きょうだい</button><button type="button" data-q="動画">動画</button></div>
+  <div id="hits"></div>
+  <div id="rest">
+  <h2>困りごとからさがす</h2>
+    <div class="cats">
+      <a href="/kosodachi/category/kimochi"><img src="/kosodachi/img/cat-kimochi.jpg" alt="" loading="lazy"><b>気持ちがしんどい日に</b><span>怒鳴ってしまった、イライラが止まらない、ひとりで抱えている（9本）</span></a>
+      <a href="/kosodachi/category/seikatsu"><img src="/kosodachi/img/cat-seikatsu.jpg" alt="" loading="lazy"><b>毎日の生活</b><span>寝かしつけ、朝の支度、ごはん、歯みがき（12本）</span></a>
+      <a href="/kosodachi/category/kodomo"><img src="/kosodachi/img/cat-kodomo.jpg" alt="" loading="lazy"><b>子どもの様子</b><span>イヤイヤ期、赤ちゃん返り、保育園の朝、かんしゃく（18本）</span></a>
+      <a href="/kosodachi/category/asobi"><img src="/kosodachi/img/cat-asobi.jpg" alt="" loading="lazy"><b>遊びと道具</b><span>知育おもちゃ、動画、絵本（5本）</span></a>
+    </div>
+  <h2>新しい読みもの</h2>
+    <div class="rows">
+      <a class="row" href="/kosodachi/yakusoku-mamoranai"><img src="/kosodachi/img/cat-kodomo.jpg" alt="" loading="lazy" width="192" height="144"><div><b>約束を守らない子に、どう伝えるか</b><span>約3分で読めます ／ 2〜3歳・4〜6歳 ／ 2026/11/04</span></div></a>
+      <a class="row" href="/kosodachi/hoikuen-yasumaseru"><img src="/kosodachi/img/cat-kodomo.jpg" alt="" loading="lazy" width="192" height="144"><div><b>保育園に行きたくない朝、休ませてもいいか迷ったら</b><span>約3分で読めます ／ 2〜3歳・4〜6歳 ／ 2026/11/03</span></div></a>
+      <a class="row" href="/kosodachi/mama-dato-nenai"><img src="/kosodachi/img/cat-kodomo.jpg" alt="" loading="lazy" width="192" height="144"><div><b>ママだと寝ないのに、パパだと寝る夜に</b><span>約3分で読めます ／ 0〜1歳・2〜3歳 ／ 2026/11/02</span></div></a>
+      <a class="row" href="/kosodachi/ikuji-nigetai"><img src="/kosodachi/img/cat-kimochi.jpg" alt="" loading="lazy" width="192" height="144"><div><b>育児から逃げたいと思った夜に</b><span>約2分で読めます ／ 年齢を問わず ／ 2026/10/25</span></div></a>
+      <a class="row" href="/kosodachi/hattatsu-soudan"><img src="/kosodachi/img/cat-kodomo.jpg" alt="" loading="lazy" width="192" height="144"><div><b>発達が気になるとき、相談すると何が起きるか</b><span>約3分で読めます ／ 年齢を問わず ／ 2026/10/24</span></div></a>
+    </div>
+  <a class="more" href="/kosodachi/">読みものをもっと見る（44本）</a>
+  <h2>連載「となりの考え方」</h2>
+  <div class="boxnote"><p>教育や発達の考え方を、毎日ひとつ、暮らしの言葉にして note に書いています。</p><p><a href="https://note.com/hidamari_sodachi" target="_blank" rel="noopener">note で読む</a></p></div>
   </div>
 
-  <h2>読みもの</h2>
-  <p class="note">いま困っていることから読めます。</p>
-  <div id="articles"></div>
-
-  <div class="card" style="margin-top:24px">
-    <p><b>連載「となりの考え方」</b></p>
-    <p class="note">教育・発達の考え方を1つずつ取り上げて、子育てのとなりに並べていく連載です。note で公開しています。</p>
-    <a class="btn sub" href="https://note.com/hidamari_sodachi" target="_blank" rel="noopener">note で連載を読む</a>
+  <div class="cta">
+    <b>わが家のこそだちタイプ診断</b>
+    <p>18問・約3分。お名前もメールアドレスもいりません。<br>子育てのかたちを、8つの風景にしてお返しします。</p>
+    <a href="/matcher/">診断をはじめる</a>
   </div>
-
   <footer>
-    <p>ひだまりこそだち<br>
-      <a href="/matcher/">こそだちタイプ診断</a> ・
-      <a href="/kosodachi/">読みもの</a> ・
-      <a href="/soudan/">頼れる相談先</a> ・
+    <p><a href="/">トップ</a> ・ <a href="/kosodachi/">読みもの</a> ・ <a href="/kosodachi/all">すべての読みもの</a> ・
+      <a href="/soudan/">頼れる相談先</a> ・ <a href="/matcher/">こそだちタイプ診断</a> ・
       <a href="/about/">このサイトについて</a> ・
-      <a href="https://note.com/hidamari_sodachi" target="_blank" rel="noopener">note</a> ・
+      <a href="https://note.com/hidamari_sodachi" target="_blank" rel="noopener">note の連載</a> ・
       <a href="/privacy/">プライバシーについて</a></p>
-    <p style="margin-top:10px">このサイトの記事は、教育・発達に関する複数の理論をもとにした読みものです。
+    <p style="margin-top:10px">このサイトの記事は、教育・発達に関する複数の考え方をもとにした読みものです。
       医療・心理の診断や治療にかわるものではありません。
       気がかりが強いときは、地域の子育て支援センターや小児科にご相談ください。</p>
   </footer>
 </div>
 <script type="module">
-// 記事一覧は build_site_articles.py が articles.json を生成する
-const res = await fetch("/kosodachi/articles.json").catch(() => null);
-const items = res && res.ok ? await res.json() : [];
-document.getElementById("articles").innerHTML = items.length
-  ? items.slice(0, 8).map(a => `<a class="other" href="/kosodachi/${a.slug}"><b>${a.title}</b>
-      <span>${a.description}</span></a>`).join("")
-    + `<a class="btn sub" href="/kosodachi/" style="margin-top:12px">読みもの一覧（${items.length}本）</a>`
-  : `<p class="note">準備中です。</p>`;
+// 困りごとの言葉で読みものをさがす（articles.json を読んで、その場で絞る）
+const box = document.getElementById("q"), out = document.getElementById("hits"), rest = document.getElementById("rest");
+const items = await fetch("/kosodachi/articles.json").then(r => r.json()).catch(() => []);
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const kana = s => s.toLowerCase().replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60)).replace(/\s+/g, "");
+function run() {
+  const words = box.value.trim().split(/[\s　]+/).filter(Boolean).map(kana);
+  if (!words.length) { out.innerHTML = ""; rest.hidden = false; return; }
+  const hit = items.filter(a => { const t = kana(a.title + a.description + (a.kw || "")); return words.every(w => t.includes(w)); })
+    .sort((x, y) => words.some(w => kana(y.title).includes(w)) - words.some(w => kana(x.title).includes(w)));
+  rest.hidden = true;
+  out.innerHTML = hit.length
+    ? `<p class="hint">${hit.length}本 見つかりました</p><div class="rows">` + hit.map(a =>
+        `<a class="row" href="/kosodachi/${a.slug}"><img src="${a.img}" alt="" loading="lazy"><div><b>${esc(a.title)}</b><span>${esc(a.meta)}</span></div></a>`).join("") + "</div>"
+    : `<p class="empty">その言葉の読みものは、まだありません。<br>「寝ない」「イヤイヤ」「ごはん」など、短い言葉でためしてみてください。</p>`;
+}
+box.addEventListener("input", run);
+document.querySelectorAll("[data-q]").forEach(b => b.addEventListener("click", () => { box.value = b.dataset.q; run(); box.scrollIntoView({block:"center"}); }));
+const q0 = new URLSearchParams(location.search).get("q"); if (q0) { box.value = q0; run(); }
 </script>
 </body>
 </html>

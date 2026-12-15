@@ -4,73 +4,100 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>子育ての読みもの一覧 | ひだまりこそだち</title>
-<meta name="description" content="寝かしつけ、イヤイヤ、イライラ。2〜3分で読める子育てのヒントを集めています。">
+<meta name="description" content="寝かしつけ、イヤイヤ、イライラ。2〜3分で読める、子育ての読みものを集めています。">
 <link rel="canonical" href="https://hidamari-kosodachi.com/kosodachi/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="いま困っていること、ありますか？ | ひだまりこそだち">
-<meta property="og:description" content="寝かしつけ、イヤイヤ、イライラ。2〜3分で読める子育てのヒントを集めています。">
+<meta property="og:description" content="寝かしつけ、イヤイヤ、イライラ。2〜3分で読める、子育ての読みものを集めています。">
 <meta property="og:url" content="https://hidamari-kosodachi.com/kosodachi/">
 <meta property="og:image" content="https://hidamari-kosodachi.com/og/kosodachi.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/matcher/logo.svg">
 <link rel="stylesheet" href="/matcher/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&display=swap">
+<link rel="stylesheet" href="/kosodachi/site.css">
 </head>
-<body>
+<body class="yomi">
 <div class="wrap">
-  <header class="site"><img src="/matcher/logo.svg" alt=""><span class="name">ひだまりこそだち</span></header>
+  <header class="top">
+    <a class="brand" href="/"><img src="/matcher/logo.svg" alt="">ひだまりこそだち</a>
+    <nav><a href="/kosodachi/">読みもの</a><a href="/matcher/">タイプ診断</a><a href="/soudan/">相談先</a></nav>
+  </header>
   <h1>いま困っていること、ありますか？</h1>
-  <p class="lead">寝かしつけ、イヤイヤ、イライラ。2〜3分で読める子育てのヒントを集めています。</p>
-  <h2>いま困っていることから</h2>
-      <a class="cat" href="/kosodachi/category/kimochi"><b>気持ちがしんどい日に</b><span>怒鳴ってしまった、イライラが止まらない、ひとりで抱えている</span><span class="n">9本</span></a>
-      <a class="cat" href="/kosodachi/category/seikatsu"><b>毎日の生活</b><span>寝かしつけ、朝の支度、ごはん、歯みがき</span><span class="n">12本</span></a>
-      <a class="cat" href="/kosodachi/category/kodomo"><b>子どもの様子</b><span>イヤイヤ期、赤ちゃん返り、保育園の朝、かんしゃく</span><span class="n">18本</span></a>
-      <a class="cat" href="/kosodachi/category/asobi"><b>遊びと道具</b><span>知育おもちゃ、動画、絵本</span><span class="n">5本</span></a>
-  <h2>よくある困りごと</h2>
-      <a class="quick" href="/kosodachi/nekashitsuke-jikan">今夜、寝てくれない</a>
-      <a class="quick" href="/kosodachi/asa-no-shitaku">朝からもう疲れた</a>
-      <a class="quick" href="/kosodachi/iyaiya-tsukareta">「いや」しか言わない</a>
-      <a class="quick" href="/kosodachi/hitori-de-kakaeru">ひとりで抱えている</a>
-      <a class="quick" href="/kosodachi/hoka-to-kuraberu">子どもの育ちが気になる</a>
+  <p class="lead">寝かしつけ、イヤイヤ、イライラ。2〜3分で読める、子育ての読みものを集めています。</p>
+  <div class="search"><input id="q" type="search" placeholder="困っていることを入れる（例：寝ない）" aria-label="読みものをさがす" autocomplete="off"></div>
+  <div class="chips"><button type="button" data-q="寝ない">寝ない</button><button type="button" data-q="イヤイヤ">イヤイヤ</button><button type="button" data-q="ごはん">ごはん</button><button type="button" data-q="朝">朝</button><button type="button" data-q="イライラ">イライラ</button><button type="button" data-q="保育園">保育園</button><button type="button" data-q="きょうだい">きょうだい</button><button type="button" data-q="動画">動画</button></div>
+  <div id="hits"></div>
+  <div id="rest">
+  <h2>困りごとからさがす</h2>
+    <div class="cats">
+      <a href="/kosodachi/category/kimochi"><img src="/kosodachi/img/cat-kimochi.jpg" alt="" loading="lazy"><b>気持ちがしんどい日に</b><span>怒鳴ってしまった、イライラが止まらない、ひとりで抱えている（9本）</span></a>
+      <a href="/kosodachi/category/seikatsu"><img src="/kosodachi/img/cat-seikatsu.jpg" alt="" loading="lazy"><b>毎日の生活</b><span>寝かしつけ、朝の支度、ごはん、歯みがき（12本）</span></a>
+      <a href="/kosodachi/category/kodomo"><img src="/kosodachi/img/cat-kodomo.jpg" alt="" loading="lazy"><b>子どもの様子</b><span>イヤイヤ期、赤ちゃん返り、保育園の朝、かんしゃく（18本）</span></a>
+      <a href="/kosodachi/category/asobi"><img src="/kosodachi/img/cat-asobi.jpg" alt="" loading="lazy"><b>遊びと道具</b><span>知育おもちゃ、動画、絵本（5本）</span></a>
+    </div>
+  <h2>新しい読みもの</h2>
+    <div class="rows">
+      <a class="row" href="/kosodachi/yakusoku-mamoranai"><img src="/kosodachi/img/cat-kodomo.jpg" alt="" loading="lazy" width="192" height="144"><div><b>約束を守らない子に、どう伝えるか</b><span>約3分で読めます ／ 2〜3歳・4〜6歳 ／ 2026/11/04</span></div></a>
+      <a class="row" href="/kosodachi/hoikuen-yasumaseru"><img src="/kosodachi/img/cat-kodomo.jpg" alt="" loading="lazy" width="192" height="144"><div><b>保育園に行きたくない朝、休ませてもいいか迷ったら</b><span>約3分で読めます ／ 2〜3歳・4〜6歳 ／ 2026/11/03</span></div></a>
+      <a class="row" href="/kosodachi/mama-dato-nenai"><img src="/kosodachi/img/cat-kodomo.jpg" alt="" loading="lazy" width="192" height="144"><div><b>ママだと寝ないのに、パパだと寝る夜に</b><span>約3分で読めます ／ 0〜1歳・2〜3歳 ／ 2026/11/02</span></div></a>
+      <a class="row" href="/kosodachi/ikuji-nigetai"><img src="/kosodachi/img/cat-kimochi.jpg" alt="" loading="lazy" width="192" height="144"><div><b>育児から逃げたいと思った夜に</b><span>約2分で読めます ／ 年齢を問わず ／ 2026/10/25</span></div></a>
+      <a class="row" href="/kosodachi/hattatsu-soudan"><img src="/kosodachi/img/cat-kodomo.jpg" alt="" loading="lazy" width="192" height="144"><div><b>発達が気になるとき、相談すると何が起きるか</b><span>約3分で読めます ／ 年齢を問わず ／ 2026/10/24</span></div></a>
+      <a class="row" href="/kosodachi/wagamama-iyaiya"><img src="/kosodachi/img/cat-kodomo.jpg" alt="" loading="lazy" width="192" height="144"><div><b>わがまま？それともイヤイヤ？と迷うとき</b><span>約2分で読めます ／ 2〜3歳 ／ 2026/10/23</span></div></a>
+    </div>
+  <a class="more" href="/kosodachi/all">すべての読みもの（44本）</a>
   <h2>まず読んでほしい一本</h2>
-      <div class="card-item"><a class="card-title" href="/kosodachi/donatte-shimatta">「怒鳴ってしまった」と後悔する夜に</a><p class="card-desc">怒鳴ってしまった日でも、親子の関係はやり直せます。今夜できる3つのことと、怒鳴ってしまう理由（性格ではなく余裕の量）、そして週に何度かは声が大きくなるのがふつうだということ。</p><p class="card-meta">約3分 ・ 年齢を問わず</p></div>
-  <h2>もう少し絞って探す</h2>
-  <p class="tag-axis">年齢</p>
-  <p class="tags"><a class="tag-chip" href="/kosodachi/tag/age-0-1">0〜1歳<span class="n">5</span></a><a class="tag-chip" href="/kosodachi/tag/age-2-3">2〜3歳<span class="n">24</span></a><a class="tag-chip" href="/kosodachi/tag/age-4-6">4〜6歳<span class="n">7</span></a><a class="tag-chip" href="/kosodachi/tag/age-any">年齢を問わず<span class="n">13</span></a></p>
-  <p class="tag-axis">場面</p>
-  <p class="tags"><a class="tag-chip" href="/kosodachi/tag/morning">朝<span class="n">5</span></a><a class="tag-chip" href="/kosodachi/tag/meal">食事<span class="n">2</span></a><a class="tag-chip" href="/kosodachi/tag/bedtime">寝る前<span class="n">10</span></a><a class="tag-chip" href="/kosodachi/tag/hoikuen">保育園<span class="n">4</span></a><a class="tag-chip" href="/kosodachi/tag/asobi">遊び<span class="n">8</span></a><a class="tag-chip" href="/kosodachi/tag/kaimono">買うか迷う<span class="n">2</span></a></p>
-  <p class="tag-axis">気持ち</p>
-  <p class="tags"><a class="tag-chip" href="/kosodachi/tag/iraira">イライラ<span class="n">9</span></a><a class="tag-chip" href="/kosodachi/tag/jiko">自己嫌悪<span class="n">7</span></a><a class="tag-chip" href="/kosodachi/tag/fuan">不安<span class="n">12</span></a><a class="tag-chip" href="/kosodachi/tag/tsukare">疲れ<span class="n">9</span></a></p>
-  <p class="tag-axis">関係</p>
-  <p class="tags"><a class="tag-chip" href="/kosodachi/tag/kyodai">きょうだい<span class="n">3</span></a><a class="tag-chip" href="/kosodachi/tag/papa">パパ<span class="n">3</span></a></p>
-  <h2>新着</h2>
-      <div class="card-item"><a class="card-title" href="/kosodachi/yakusoku-mamoranai">約束を守らない子に、どう伝えるか</a><p class="card-desc">「あと1回って言ったよね」が通じない3〜5歳の子に。約束を守れないのは、うそをついているからではなく、先のことを覚えておく力がまだ育っている途中だからです。守りやすい約束の作り方を書いています。</p><p class="card-meta">約3分 ・ 2026/11/04 ・ 2〜3歳・4〜6歳</p></div>
-      <div class="card-item"><a class="card-title" href="/kosodachi/hoikuen-yasumaseru">保育園に行きたくない朝、休ませてもいいか迷ったら</a><p class="card-desc">「行きたくない」と泣く朝に、保育園を休ませていいか迷うとき。たまに休ませても、行きしぶりが長引くとは限りません。休ませるときと送り出すときの目安、どちらの日にもできることを書いています。</p><p class="card-meta">約3分 ・ 2026/11/03 ・ 2〜3歳・4〜6歳</p></div>
-      <div class="card-item"><a class="card-title" href="/kosodachi/mama-dato-nenai">ママだと寝ないのに、パパだと寝る夜に</a><p class="card-desc">寝かしつけで「ママだと寝ないのに、パパやおばあちゃんだとすっと寝る」とき。ママがだめなのではなく、ママがいると「まだ遊べる・まだ甘えられる」と分かっているから起きていられることが多いです。今夜できることを書いています。</p><p class="card-meta">約3分 ・ 2026/11/02 ・ 0〜1歳・2〜3歳</p></div>
-      <div class="card-item"><a class="card-title" href="/kosodachi/ikuji-nigetai">育児から逃げたいと思った夜に</a><p class="card-desc">育児に疲れて「やめたい」「逃げたい」と思ってしまった夜に。そう思うのは親失格ではないこと、親の燃え尽きについて研究で分かっていること、今夜と今週できることを書いています。</p><p class="card-meta">約2分 ・ 2026/10/25 ・ 年齢を問わず</p></div>
-      <div class="card-item"><a class="card-title" href="/kosodachi/hattatsu-soudan">発達が気になるとき、相談すると何が起きるか</a><p class="card-desc">ことばが遅い、癇癪が多い、目が合いにくい。発達障害かもと不安で検索しているとき、どこに相談すると何が起きるのか。健診・保健センターの発達相談から、その後の流れまでを書いています。</p><p class="card-meta">約3分 ・ 2026/10/24 ・ 年齢を問わず</p></div>
-  <p style="margin-top:14px"><a class="btn sub" href="/kosodachi/all">すべての読みもの（44本）</a></p>
-  <div class="card" style="margin-top:26px">
-    <p><b>読むより、誰かに話したいとき</b></p>
-    <p class="note">ひとりで抱えなくても大丈夫です。無料で使える相談先をまとめています。</p>
-    <a class="btn sub" href="/soudan/">頼れる相談先を見る</a>
+    <div class="rows">
+      <a class="row" href="/kosodachi/donatte-shimatta"><img src="/kosodachi/img/cat-kimochi.jpg" alt="" loading="lazy" width="192" height="144"><div><b>「怒鳴ってしまった」と後悔する夜に</b><span>約3分で読めます ／ 年齢を問わず</span></div></a>
+    </div>
+  <h2>年齢や場面でさがす</h2>
+  <p class="axis">年齢でさがす</p>
+  <div class="chips"><a href="/kosodachi/tag/age-0-1">0〜1歳<span class="n">5</span></a><a href="/kosodachi/tag/age-2-3">2〜3歳<span class="n">24</span></a><a href="/kosodachi/tag/age-4-6">4〜6歳<span class="n">7</span></a><a href="/kosodachi/tag/age-any">年齢を問わず<span class="n">13</span></a></div>
+  <p class="axis">場面でさがす</p>
+  <div class="chips"><a href="/kosodachi/tag/morning">朝<span class="n">5</span></a><a href="/kosodachi/tag/meal">食事<span class="n">2</span></a><a href="/kosodachi/tag/bedtime">寝る前<span class="n">10</span></a><a href="/kosodachi/tag/hoikuen">保育園<span class="n">4</span></a><a href="/kosodachi/tag/asobi">遊び<span class="n">8</span></a><a href="/kosodachi/tag/kaimono">買うか迷う<span class="n">2</span></a></div>
+  <p class="axis">気持ちでさがす</p>
+  <div class="chips"><a href="/kosodachi/tag/iraira">イライラ<span class="n">9</span></a><a href="/kosodachi/tag/jiko">自己嫌悪<span class="n">7</span></a><a href="/kosodachi/tag/fuan">不安<span class="n">12</span></a><a href="/kosodachi/tag/tsukare">疲れ<span class="n">9</span></a></div>
+  <p class="axis">関係でさがす</p>
+  <div class="chips"><a href="/kosodachi/tag/kyodai">きょうだい<span class="n">3</span></a><a href="/kosodachi/tag/papa">パパ<span class="n">3</span></a></div>
+  <div class="boxnote" style="margin-top:30px"><p class="ttl">読むより、誰かに話したいとき</p><p>ひとりで抱えなくても大丈夫です。無料で使える<a href="/soudan/">相談先</a>をまとめています。</p></div>
   </div>
 
-  <div class="card" style="margin-top:24px">
-    <p><b>わが家のこそだちタイプ診断</b></p>
-    <p class="note">18問・約3分。子育てのかたちを8つの風景にしてお返しします。</p>
-    <a class="btn" href="/matcher/">診断をはじめる</a>
+  <div class="cta">
+    <b>わが家のこそだちタイプ診断</b>
+    <p>18問・約3分。お名前もメールアドレスもいりません。<br>子育てのかたちを、8つの風景にしてお返しします。</p>
+    <a href="/matcher/">診断をはじめる</a>
   </div>
   <footer>
-    <p><a href="/">トップ</a> ・ <a href="/kosodachi/">読みもの</a> ・
-      <a href="/kosodachi/all">すべての読みもの</a> ・
-      <a href="/soudan/">頼れる相談先</a> ・
+    <p><a href="/">トップ</a> ・ <a href="/kosodachi/">読みもの</a> ・ <a href="/kosodachi/all">すべての読みもの</a> ・
+      <a href="/soudan/">頼れる相談先</a> ・ <a href="/matcher/">こそだちタイプ診断</a> ・
       <a href="/about/">このサイトについて</a> ・
-      <a href="/matcher/">診断</a> ・
       <a href="https://note.com/hidamari_sodachi" target="_blank" rel="noopener">note の連載</a> ・
       <a href="/privacy/">プライバシーについて</a></p>
-    <p style="margin-top:10px">このサイトの記事は、教育・発達に関する複数の理論をもとにした読みものです。
-      医療・心理の診断や治療にかわるものではありません。</p>
+    <p style="margin-top:10px">このサイトの記事は、教育・発達に関する複数の考え方をもとにした読みものです。
+      医療・心理の診断や治療にかわるものではありません。
+      気がかりが強いときは、地域の子育て支援センターや小児科にご相談ください。</p>
   </footer>
 </div>
+<script type="module">
+// 困りごとの言葉で読みものをさがす（articles.json を読んで、その場で絞る）
+const box = document.getElementById("q"), out = document.getElementById("hits"), rest = document.getElementById("rest");
+const items = await fetch("/kosodachi/articles.json").then(r => r.json()).catch(() => []);
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const kana = s => s.toLowerCase().replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60)).replace(/\s+/g, "");
+function run() {
+  const words = box.value.trim().split(/[\s　]+/).filter(Boolean).map(kana);
+  if (!words.length) { out.innerHTML = ""; rest.hidden = false; return; }
+  const hit = items.filter(a => { const t = kana(a.title + a.description + (a.kw || "")); return words.every(w => t.includes(w)); })
+    .sort((x, y) => words.some(w => kana(y.title).includes(w)) - words.some(w => kana(x.title).includes(w)));
+  rest.hidden = true;
+  out.innerHTML = hit.length
+    ? `<p class="hint">${hit.length}本 見つかりました</p><div class="rows">` + hit.map(a =>
+        `<a class="row" href="/kosodachi/${a.slug}"><img src="${a.img}" alt="" loading="lazy"><div><b>${esc(a.title)}</b><span>${esc(a.meta)}</span></div></a>`).join("") + "</div>"
+    : `<p class="empty">その言葉の読みものは、まだありません。<br>「寝ない」「イヤイヤ」「ごはん」など、短い言葉でためしてみてください。</p>`;
+}
+box.addEventListener("input", run);
+document.querySelectorAll("[data-q]").forEach(b => b.addEventListener("click", () => { box.value = b.dataset.q; run(); box.scrollIntoView({block:"center"}); }));
+const q0 = new URLSearchParams(location.search).get("q"); if (q0) { box.value = q0; run(); }
+</script>
 </body>
 </html>
