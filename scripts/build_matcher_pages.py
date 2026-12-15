@@ -74,7 +74,10 @@ def page(t: dict, types: dict, order: list, disc: str) -> str:
 </head>
 <body>
 <div class="wrap">
-  <header class="site"><img src="../logo.svg" alt=""><span class="name">ひだまりこそだち</span></header>
+  <header class="top">
+    <a class="brand" href="/"><img src="/matcher/logo.svg" alt="">ひだまりこそだち</a>
+    <nav><a href="/kosodachi/">読みもの</a><a href="/matcher/">タイプ診断</a><a href="/soudan/">相談先</a></nav>
+  </header>
   <p class="step">わが家のこそだちタイプ</p>
   <div class="typename">{e(t['label'])}</div>
   <span class="axes">{e(t['axes'])}</span>
@@ -122,7 +125,10 @@ def _article_urls() -> list[str]:
             (l.split(":", 1)[0].strip(), l.split(":", 1)[1].strip())
             for l in head.splitlines() if ":" in l
         )
-        if meta.get("status") == "published" and meta.get("slug"):
+        # 予約公開（date が未来）の記事は、まだ sitemap に出さない（日本時間で判定）
+        import datetime as _dt
+        today = _dt.datetime.now(_dt.timezone(_dt.timedelta(hours=9))).date().isoformat()
+        if meta.get("status") == "published" and meta.get("slug") and meta.get("date", "") <= today:
             urls.append(f"{SITE}/kosodachi/{meta['slug']}")
     # カテゴリ・タグの一覧ページ（生成済みのものだけ）
     web = ROOT / "web/kosodachi"

@@ -1,13 +1,14 @@
+@import url("https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&display=swap");
 /* ひだまりこそだち 診断サイト — ブランド配色は scripts/note_thumbnail.py と共通 */
 :root{
-  --bg:#fef3c7; --sun:#fbbf24; --accent:#c2410c; --sub:#b45309;
-  --title:#3a2b1a; --muted:#6b5b4a; --card:#fffdf7; --line:#e7dcc6;
+  --bg:#fffaf0; --sun:#fbbf24; --accent:#c2410c; --sub:#b45309;
+  --title:#3a2b1a; --muted:#6b5b4a; --card:#ffffff; --line:#efe4cf;
   --radius:14px; --maxw:680px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
 body{
-  font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",system-ui,sans-serif;
+  font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic",system-ui,sans-serif; font-weight:500;
   background:var(--bg); color:var(--title); line-height:1.85;
   font-size:16px; padding:0 16px env(safe-area-inset-bottom,0px);
 }
@@ -137,3 +138,14 @@ p, li, .lead, .note, .ab, .theory, .other span {
 .about-article .ttl{font-weight:700; font-size:.9rem; color:var(--sub); margin:0 0 8px}
 .about-article p{margin:0 0 6px; font-size:.82rem; color:var(--muted); line-height:1.8}
 .about-article a{color:var(--sub)}
+
+/* 上の帯（全ページ共通・2026-12-15） */
+.top{display:flex; align-items:center; justify-content:space-between; gap:8px; padding:14px 0 10px}
+.top .brand{white-space:nowrap; display:flex; align-items:center; gap:8px; text-decoration:none; color:var(--sub); font-weight:700; letter-spacing:.02em; font-size:.95rem}
+.top .brand img{width:30px; height:30px}
+.top nav{display:flex; gap:0}
+.top nav a{font-size:.78rem; text-decoration:none; color:var(--muted); padding:6px 7px; border-radius:99px; white-space:nowrap}
+.top nav a:hover{background:#fff1d6; color:var(--accent)}
+.wrap{padding-top:0}
+.card{border-radius:18px}
+.hero-img{display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; border-radius:18px; margin:6px 0 20px; background:#fff1d6}
