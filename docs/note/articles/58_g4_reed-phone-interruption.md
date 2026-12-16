@@ -8,10 +8,13 @@ series: "研究（毎日1本）"
 category: research
 genre: G4
 tone: T2
-status: ceo_approved
+status: published
 ceo_review_required: false
 ceo_reviewed: 2026-11-30
 created: 2026-11-30
+note_draft_key: n8106fab0259b
+published: 2026-12-17
+published_url: https://note.com/hidamari_sodachi/n/n8106fab0259b
 author: サブエージェント起草（研究（毎日1本）・型 v2）
 note_tags: [子育ての悩み, 子育て, 育児, スマホ, 言葉の発達, 2歳, 話しかけ, 育児のヒント, 子育て研究]
 eyecatch_title: "子どもと話している途中で|電話が鳴ったら？"

@@ -8,10 +8,13 @@ series: "研究（毎日1本）"
 category: research
 genre: G4
 tone: T2
-status: ceo_approved
+status: published
 ceo_review_required: false
 ceo_reviewed: 2026-11-30
 created: 2026-11-30
+note_draft_key: nc923d1bf58b1
+published: 2026-12-17
+published_url: https://note.com/hidamari_sodachi/n/nc923d1bf58b1
 author: メインClaude（CEO・研究（毎日1本））
 note_tags: [子育ての悩み, 子育て, 育児, 1歳, 赤ちゃん, ねばり強さ, 親の姿, 育児のヒント, 子育て研究]
 eyecatch_title: "ビンのふたが開かないとき|子どもが見ていたら？"
