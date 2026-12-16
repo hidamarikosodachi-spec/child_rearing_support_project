@@ -16,7 +16,7 @@ author: Claude（サブエージェント・初稿）
 note_tags: [子育ての悩み, 子育て, 育児, 4歳, がまん, おやつ, 自制心, 育児のヒント, 子育て研究]
 eyecatch_title: "「がまんできない子」は|将来困るの？"
 eyecatch_tag: "4歳｜おやつを待てない"
-eyecatch_scene: "日本の家庭の夕方の台所。画面の右半分に、4歳ごろの子が床に立って、棚の上のおやつの袋に手をのばしている全身と、その横でエプロン姿の母親がしゃがんで子の顔を見ている全身が見える。画面の左下は木の床だけ。絵に文字を入れない。"
+eyecatch_scene: "日本の家庭の夕方の台所。画面の右半分に、4歳ごろの子が床に立って、調理台の上に置かれた無地のクッキーの小皿に手をのばしている全身と、その横でエプロン姿の母親がしゃがんで子の顔を見ている全身が見える。お菓子の袋や箱は描かない。商品名・ロゴ・文字・ラベルは一切描かない。棚に物を並べない。画面の左下は木の床だけ。子どもは長そでの服と長ズボンをきちんと着ている。"
 source:
   - Watts TW, Duncan GJ, Quan H. Revisiting the Marshmallow Test: A Conceptual Replication Investigating Links Between Early Delay of Gratification and Later Outcomes. Psychological Science 29(7):1159-1177 (2018). DOI 10.1177/0956797618761661（2026-11-30 OpenAlex の抄録で照合。本文は未入手）
 target_chars: 1200-1600
