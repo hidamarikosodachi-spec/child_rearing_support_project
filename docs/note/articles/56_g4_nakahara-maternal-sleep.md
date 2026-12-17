@@ -8,7 +8,7 @@ series: "研究（毎日1本）"
 category: research
 genre: G4
 tone: T2
-status: draft  # 保留（2026-11-29 CEO）: 対象が妊娠前・妊娠中の睡眠で読者（0〜6歳の親）とずれる。母親を責める読みのリスクあり
+status: rejected  # 不採用（2026-12-18 CEO）: 対象が妊娠前・妊娠中の睡眠で読者（0〜6歳の親）とずれ、母親を責める読みになりうる。出さない
 ceo_review_required: true
 created: 2026-11-29
 author: メインClaude（CEO・研究（毎日1本））

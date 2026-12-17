@@ -8,7 +8,7 @@ series: "研究（毎日1本）"
 category: research
 genre: G4
 tone: T2
-status: draft
+status: rejected  # 不採用（2026-12-18 CEO）: レビュー論文で、保護者が今日使える中身が薄い。出さない
 ceo_review_required: true  # 保留: レビュー論文で保護者向けの中身が薄い（11/22 CEO）
 ceo_reviewed:
 note_draft_key:

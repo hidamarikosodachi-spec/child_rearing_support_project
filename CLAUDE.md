@@ -111,6 +111,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - **Instagram は Instagram ログイン方式（`graph.instagram.com`）で動いている**。6月に「Facebookページ必須」と判断したのは旧方式の話で、**いまはリール・ストーリー・コメントすべて FB ページ不要**。
 - **リンクスタンプは API では貼れない**（仕様）。ストーリーは画像内で「プロフィールのリンクから」と案内して受ける。
 - **Chromium 起動には `LD_LIBRARY_PATH=$HOME/.local/opt/libs/extracted/usr/lib/x86_64-linux-gnu` が要る**（この端末固有）。
+- **サイトのデプロイは必ず `web/` の中から行う**（`cd web && npx wrangler pages deploy .`）。リポジトリ直下から `deploy web` とすると `web/functions` が載らず、`/go/` の転送と診断の保存が止まる（2026-12-16〜18 に実際に止まった）。**確認は GET で**：`curl -I`（HEAD）は Functions が動いていても 200 を返すので判定に使えない。`curl -s -o /dev/null -w '%{http_code}' https://hidamari-kosodachi.com/go/n000000000000` が 302 なら正常。
 - **Instagram をブラウザ自動操作しない**（Threads と同一アカウント系列のため連鎖停止リスク）。
 
 ## よく使うコマンド
