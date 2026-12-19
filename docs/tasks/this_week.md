@@ -2,7 +2,7 @@
 tags: [tasks, weekly, operations]
 status: active
 week: 2026-12-21 〜 2026-12-27
-updated: 2026-12-18
+updated: 2026-12-19
 updated_by: メインClaude（CEO）
 related: [[backlog]] [[posting_schedule]] [[kgi_kpi_pdca_v1]] [[pdca_log]] [[monetization_strategy_v1]]
 ---
@@ -22,7 +22,7 @@ related: [[backlog]] [[posting_schedule]] [[kgi_kpi_pdca_v1]] [[pdca_log]] [[mon
 | 日 | note | フォロー | Threads | そのほか |
 |---|---|---|---|---|
 | 金 12/18 | ✅ 61 「がまんできない子」（n5c29507b7b1d） | ✅ 5/5 | ✅ 告知（手動） | 見出し画像✅・マガジン✅（36本）／自分の記事への返信2✅／**原稿3本（66・67・68）✅**／53・56 は不採用／週次 PDCA✅／**サイトの Functions が 12/16〜18 に止まっていたのを直した** |
-| 土 12/19 | ⬜ 62 「あとでね」の約束（Kidd 2013） | ⬜ | 📣 | 朝の自動デプロイのあと `/go/` が 302 かを確かめる |
+| 土 12/19 | ✅ 62 「あとでね」の約束（n5ef4fd3980d3） | ✅ 5/5 | ✅ 告知（手動・夜） | 見出し画像✅・マガジン✅（37本）／**朝の自動デプロイのあと `/go/` は 302＝修正が効いている**／63 の見出し画像と Threads 下書きを先行作成 |
 | 日 12/20 | ⬜ 63 高い声で話しかける（Ferjan Ramírez 2020） | ⬜ | 📣 | **判定：F-5**／接触コメント3／**題と見出し画像の比較（開かれた記事と開かれなかった記事）** |
 
 ## 来週の予定（私が回す）

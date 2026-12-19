@@ -9,7 +9,10 @@ series: "研究（毎日1本）"
 category: research
 genre: G4
 tone: T2
-status: ceo_approved  # 2026-12-06 CEO：PMC の全文（PMC3730121）で手順と数字を照合し、型 v3 で書き直した
+status: published
+note_draft_key: n5ef4fd3980d3
+published: 2026-12-19
+published_url: https://note.com/hidamari_sodachi/n/n5ef4fd3980d3
 ceo_review_required: false
 ceo_reviewed: 2026-12-06
 created: 2026-11-30
