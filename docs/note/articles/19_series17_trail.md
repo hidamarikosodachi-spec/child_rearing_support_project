@@ -48,6 +48,8 @@ matcher_url: https://hidamari-kosodachi.com/matcher/
 
 今日は、そんな場面について、心理学者ヴィゴツキーさんの考え方をご紹介します。
 
+パパ・ママの関わり方には、8つの形があります。わが家がどの形に近いかは、[3つの問いに答えるかんたん診断（30秒）](https://hidamari-kosodachi.com/matcher/quick/?utm_source=note&utm_campaign=type_lead)で、先に見ることもできます。
+
 **今日の子育てヒント：「すごいね」の代わりに、「どうやったの？」とひとつ聞いてみる。**
 
 ## 子どもには、「少しだけ届かない」ところがある

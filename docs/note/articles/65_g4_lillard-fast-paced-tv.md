@@ -9,7 +9,10 @@ series: "研究（毎日1本）"
 category: research
 genre: G4
 tone: T2
-status: ceo_approved  # 2026-12-06 CEO：Europe PMC の抄録で照合して作成。全文は取得できず（PMC が機械的な取得を弾く）。数字は抄録にあるものだけ
+status: published
+note_draft_key: nb411fc50ea56
+published: 2026-12-21
+published_url: https://note.com/hidamari_sodachi/n/nb411fc50ea56
 ceo_review_required: false
 ceo_reviewed: 2026-12-06
 created: 2026-12-06

@@ -47,6 +47,8 @@ matcher_url: https://hidamari-kosodachi.pages.dev/matcher/
 
 今日は、先を読んで動くのが得意な「灯台タイプ」の関わり方について、ボウルビィさんの「安全基地」と、佐々木正美さんの考え方と一緒にご紹介します。
 
+パパ・ママの関わり方には、8つの形があります。わが家がどの形に近いかは、[3つの問いに答えるかんたん診断（30秒）](https://hidamari-kosodachi.com/matcher/quick/?utm_source=note&utm_campaign=type_lead)で、先に見ることもできます。
+
 **今日の子育てヒント：手を出しそうになったら、心の中で3つ数えてみる。**
 
 ## 先回りは、子どもが出ていくための足場になる

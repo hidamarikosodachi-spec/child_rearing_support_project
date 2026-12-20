@@ -47,6 +47,8 @@ matcher_url: https://hidamari-kosodachi.com/matcher/
 
 今日は、そんな「整えて待つ」関わり方について、マリア・モンテッソーリさんの考え方をご紹介します。
 
+パパ・ママの関わり方には、8つの形があります。わが家がどの形に近いかは、[3つの問いに答えるかんたん診断（30秒）](https://hidamari-kosodachi.com/matcher/quick/?utm_source=note&utm_campaign=type_lead)で、先に見ることもできます。
+
 **今日の子育てヒント：1日に一度だけ、「さっきの、見てたよ」と言葉にしてみる。**
 
 ## 環境を整えることは、もう関わりの一部
