@@ -9,7 +9,10 @@ series: "研究（毎日1本）"
 category: research
 genre: G4
 tone: T2
-status: ceo_approved  # 2026-12-06 CEO：Europe PMC の全文（PMC7035517）で人数・手順・結果を照合して作成
+status: published
+note_draft_key: nbe114d5650de
+published: 2026-12-20
+published_url: https://note.com/hidamari_sodachi/n/nbe114d5650de
 ceo_review_required: false
 ceo_reviewed: 2026-12-06
 created: 2026-12-06
