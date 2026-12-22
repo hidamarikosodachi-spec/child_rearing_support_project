@@ -19,12 +19,14 @@ import os
 import re
 import subprocess
 import sys
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import click
 
 ROOT = Path(__file__).resolve().parent.parent
 DB = "hidamari-matcher"
+AUTO_SEC = 120
 
 
 def _q(sql: str) -> list[dict]:
@@ -41,23 +43,50 @@ def _q(sql: str) -> list[dict]:
     return json.loads(m.group(0))[0]["results"]
 
 
+def _post_times() -> list[datetime]:
+    """Threads に投稿した時刻（UTC）。投稿の瞬間に Threads 側がリンク先を取りに来るので、それを人と数えないために使う。"""
+    out = []
+    log = ROOT / "docs/posted_log/threads.jsonl"
+    if log.exists():
+        for line in log.read_text(encoding="utf-8").splitlines():
+            try:
+                t = json.loads(line).get("posted_at")
+                if t:
+                    out.append(datetime.fromisoformat(t).astimezone(timezone.utc).replace(tzinfo=None))
+            except (ValueError, json.JSONDecodeError):
+                continue
+    return out
+
+
 @click.command(help="SNS → note のクリック数（経由元別・記事別）。")
 @click.option("--days", default=14, show_default=True)
 def main(days: int) -> None:
-    total = _q("SELECT COALESCE(src,'-') src, COUNT(*) n, MIN(created_at) first, MAX(created_at) last "
-               "FROM clicks GROUP BY src ORDER BY n DESC")
-    click.echo("=== 累計（経由元別）===")
-    if not total:
+    # 2026-12-22：Threads 経由 16件のうち 15件が「投稿した時刻の数秒以内」だった＝Threads 側の自動取得で、人ではない。
+    # UA の bot 判定をすり抜けるので、投稿時刻の前後 AUTO_SEC 秒は「投稿時の自動取得」として分けて数える。
+    posts = _post_times()
+    raw = _q("SELECT created_at, COALESCE(src,'-') src, note_key FROM clicks ORDER BY created_at")
+    for r in raw:
+        t = datetime.fromisoformat(r["created_at"])
+        r["auto"] = r["src"] == "threads" and any(abs((t - p).total_seconds()) <= AUTO_SEC for p in posts)
+        r["d"] = (t + timedelta(hours=9)).strftime("%Y-%m-%d")
+    click.echo(f"=== 累計（経由元別・人と思われる数／投稿時の自動取得＝投稿の前後{AUTO_SEC}秒）===")
+    if not raw:
         click.echo("  0 件（まだ誰も押していない）")
-    for r in total:
-        click.echo(f"  {r['src']:<10} {r['n']:>4}  初回 {r['first'][:10]}  最後 {r['last'][:10]}")
-    rows = _q("SELECT date(created_at,'+9 hours') d, COALESCE(src,'-') src, note_key, COUNT(*) n FROM clicks "
-              f"WHERE created_at >= datetime('now','-{int(days)} days') GROUP BY d, src, note_key ORDER BY d DESC, n DESC")
-    click.echo(f"\n=== 直近{days}日（日・経由元・記事）===")
-    if not rows:
+    for src in sorted({r["src"] for r in raw}):
+        rs = [r for r in raw if r["src"] == src]
+        auto = sum(r["auto"] for r in rs)
+        click.echo(f"  {src:<10} 人 {len(rs) - auto:>3}  自動 {auto:>3}  初回 {rs[0]['d']}  最後 {rs[-1]['d']}")
+    since = (datetime.now(timezone.utc) + timedelta(hours=9) - timedelta(days=days)).strftime("%Y-%m-%d")
+    click.echo(f"\n=== 直近{days}日（日・経由元・記事・人／自動）===")
+    agg: dict[tuple, list[int]] = {}
+    for r in raw:
+        if r["d"] >= since:
+            a = agg.setdefault((r["d"], r["src"], r["note_key"]), [0, 0])
+            a[1 if r["auto"] else 0] += 1
+    if not agg:
         click.echo("  0 件")
-    for r in rows:
-        click.echo(f"  {r['d']}  {r['src']:<10} {r['note_key']}  {r['n']}")
+    for (d, src, key), (human, auto) in sorted(agg.items(), reverse=True):
+        click.echo(f"  {d}  {src:<10} {key}  人 {human}  自動 {auto}")
 
 
 if __name__ == "__main__":
