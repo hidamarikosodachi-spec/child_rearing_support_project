@@ -2,11 +2,14 @@
 tags: [infrastructure, agentmemory, setup]
 status: active
 date: 2026-05-14
-updated: 2026-09-13
+updated: 2026-12-24
 related: [[VAULT_GUIDE]] [[knowledge_architecture]]
 ---
 
 # agentmemory セットアップガイド
+
+> ⚠️ **2026-12-24 から停止中**（オーナー指示）。ログイン時の常駐（`systemctl --user disable agentmemory.service`）と Claude Code のプラグイン（`~/.claude/settings.json` の `agentmemory@agentmemory: false`）の両方を止めた。データ（`~/.local/share/agentmemory`）とサービス定義は残してある。
+> 戻すとき: `systemctl --user enable --now agentmemory.service` を実行し、設定を `true` に戻す。経緯の記録先は `docs/growth/pdca_log.md` に移した。
 
 > **ひだまりこそだち の知識ベース3層構造のうち、Layer 3（AI セマンティック検索）** を担うコンポーネントの導入手順。
 > リポジトリ: https://github.com/rohitg00/agentmemory（Apache-2.0、無料）

@@ -29,7 +29,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 2. **知識ベース（`docs/knowledge/`・461ファイル規模）＝コンテンツの原料**
    - `education_theories/`（tier_s〜tier_c・`_matcher_views/` に横断ビュー）／`books/`／`research/`（D1〜D11）。
-   - 連載記事・有料記事・親向けガイドPDF の素材。3層構造（Memory / docs/knowledge / agentmemory）の分担は `docs/knowledge_architecture.md`。
+   - 連載記事・有料記事・親向けガイドPDF の素材。分担は `docs/knowledge_architecture.md`（そこにある agentmemory の層は 2026-12-24 から停止中）。
 
 3. **自動化スクリプト（`scripts/`）＝生成・配信・観測**
    - Python 中心。Node は旧リール（`reel_node/`）のみ。`.claude/skills/` が薄くラップする。
@@ -158,10 +158,10 @@ set -a && . ./.env && set +a && cd web && \
 
 ## セッション開始時の同期
 
-### 記憶（ハイブリッド・2026-05-15 確定）
+### 記憶（2026-12-24 改定）
 
-- **開始時に必須**: agentmemory を `memory_recall`（必要に応じ `memory_smart_search`）で照会してから作業に入る。**省略しない**（MCPは自動ロードされないため、照会忘れ＝記憶が使われない事故になる）。
-- **振り分け**: 日々の意思決定ログ・経緯は **agentmemory**（`memory_save`）。毎回必ず知るべき確定事項だけ **`MEMORY.md` + memory/**（肥大化させない）。人間が読む構造化知識は **`docs/`**。
+- **agentmemory は使わない**（2026-12-24 オーナー指示で自動起動を停止。照会も保存もしない・再開を再提案しない）。データと設定は残してあり、戻し方は `docs/agentmemory_setup.md` の冒頭。
+- **振り分け**: 日々の意思決定ログ・経緯は **`docs/growth/pdca_log.md`**。毎回必ず知るべき確定事項だけ **`MEMORY.md` + memory/**（肥大化させない）。人間が読む構造化知識は **`docs/`**。
 
 ### タスク管理
 
@@ -220,7 +220,7 @@ set -a && . ./.env && set +a && cd web && \
 ### 委譲
 
 専門性の要る重い作業は `Agent` で委譲してよい（ゴール/成果物/制約/期限を明示・独立タスクは並列）。
-- `knowledge-curator` — 教育理論・発達理論・育児書の知識整備（`docs/knowledge/` + agentmemory）。
+- `knowledge-curator` — 教育理論・発達理論・育児書の知識整備（`docs/knowledge/` に保存。agentmemory への保存は停止中なので求めない）。
 - `ceo` SubAgent は**廃止済み**。CEO 判断は委譲しない。
 
 ## 不可侵の制約
