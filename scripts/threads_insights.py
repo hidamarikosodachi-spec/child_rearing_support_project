@@ -83,6 +83,8 @@ def _load_posts() -> list[dict[str, Any]]:
         rec = json.loads(line)
         if not rec.get("post_id"):
             continue
+        if rec.get("deleted"):  # 削除済みの投稿は API が 400 を返すので集計から外す
+            continue
         rec["theme"] = _read_theme(rec.get("draft_path", ""))
         posts.append(rec)
     return posts
