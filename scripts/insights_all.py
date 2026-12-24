@@ -146,6 +146,41 @@ def collect_note() -> dict[str, Any]:
     }
 
 
+def collect_note_dashboard() -> dict[str, Any]:
+    """note ダッシュボードの表示回数（日別・記事別・直近28日）。ブラウザで開くので20〜30秒かかる。
+
+    取れなくても他の集計は止めない（ok: False を返す）。
+    """
+    if not NOTE_AUTH.exists():
+        return {"ok": False, "reason": "no_session"}
+    # この端末では Chromium の起動に共有ライブラリの場所の指定が要る
+    libs = Path.home() / ".local/opt/libs/extracted/usr/lib/x86_64-linux-gnu"
+    if libs.exists() and str(libs) not in os.environ.get("LD_LIBRARY_PATH", ""):
+        os.environ["LD_LIBRARY_PATH"] = f"{libs}:{os.environ.get('LD_LIBRARY_PATH', '')}".rstrip(":")
+    try:
+        from scripts.note_dashboard import fetch as fetch_dashboard
+        d = fetch_dashboard()
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "reason": f"dashboard_error: {exc}"}
+    chart, notes = d.get("chart") or [], d.get("notes") or []
+    if not chart:
+        return {"ok": False, "reason": "表示回数が返ってこなかった（セッション失効の可能性）"}
+    start = chart[0]["date"]
+    recent = [r for r in notes if r["published"] >= start]  # この期間に公開した記事
+    imps = sorted(r["impressions"] for r in recent)
+    return {
+        "ok": True,
+        "chart": chart,
+        "total28": sum(p["value"] for p in chart),
+        "last7": sum(p["value"] for p in chart[-7:]),
+        "prev7": sum(p["value"] for p in chart[-14:-7]),
+        "followers": d.get("followers"),
+        "notes": notes,
+        "recent": recent,
+        "median": imps[len(imps) // 2] if imps else 0,
+    }
+
+
 # ----------------------------------------------------------------------------
 # Threads
 # ----------------------------------------------------------------------------
@@ -257,12 +292,17 @@ def _save_history(snapshot: dict[str, Any]) -> None:
 def _summary(snapshot: dict[str, Any]) -> dict[str, Any]:
     """history に残す軽量サマリ（本文は残さない）。"""
     n, t = snapshot["note"], snapshot["threads"]
+    nd = snapshot.get("note_dashboard") or {}
     return {
         "date": snapshot["date"],
         "note": (
             {"pv": n["totals"]["pv"], "like": n["totals"]["like"], "comment": n["totals"]["comment"],
              "articles": len(n["articles"]), "unreplied": sum(a["unreplied"] for a in n["articles"])}
             if n.get("ok") else None
+        ),
+        "note_dashboard": (
+            {"imp28": nd["total28"], "imp7": nd["last7"], "followers": nd["followers"]}
+            if nd.get("ok") else None
         ),
         "threads": (
             {**t["totals"], "followers": t["account"]["followers"],
@@ -356,6 +396,34 @@ def render_dashboard(snapshot: dict[str, Any], prev: dict[str, Any] | None) -> s
                 f"| [{_short(a['title'])}]({a['url']}) |"
             )
 
+    # note 表示回数（ダッシュボード）
+    nd = snapshot.get("note_dashboard") or {}
+    if nd.get("ok"):
+        diff = nd["last7"] - nd["prev7"]
+        L += [
+            "", "## note 表示回数（直近28日）", "",
+            f"- 28日の合計 **{nd['total28']}**／直近7日 **{nd['last7']}**（その前7日 {nd['prev7']}・{'+' if diff >= 0 else ''}{diff}）"
+            f"／フォロワー {nd['followers'] if nd['followers'] is not None else '—'} 人",
+            "", "| 日 | 表示 |", "|---|---|",
+        ]
+        for p in nd["chart"][-14:]:
+            L.append(f"| {p['date']} | {p['value']} |")
+        med = nd["median"]
+        L += [
+            "", "### 記事別（この期間に公開した記事・新しい順）", "",
+            f"> 表示の中央値 {med}。★ は中央値の2倍以上。開いた割合 = PV ÷ 表示。数字はどれも直近28日分。",
+            "", "| 公開日 | 表示 | PV | 開いた割合 | スキ | 記事 |", "|---|---|---|---|---|---|",
+        ]
+        for r in nd["recent"]:
+            rate = f"{r['pv'] / r['impressions'] * 100:.1f}%" if r["impressions"] else "—"
+            star = "★ " if med and r["impressions"] >= med * 2 else ""
+            L.append(
+                f"| {r['published']} | {star}{r['impressions']} | {r['pv']} | {rate} | {r['likes']} "
+                f"| [{_short(r['title'])}](https://note.com/{MY_URLNAME}/n/{r['key']}) |"
+            )
+    elif nd:
+        L += ["", "## note 表示回数（直近28日）", "", f"⚠️ 取れませんでした：{nd.get('reason')}"]
+
     # Threads 投稿別
     if t.get("ok"):
         L += [
@@ -395,11 +463,12 @@ def render_dashboard(snapshot: dict[str, Any], prev: dict[str, Any] | None) -> s
     # 推移
     hist = _load_history()
     if len(hist) >= 2:
-        L += ["", "## 推移（history.jsonl）", "", "| 集計日 | note PV | note スキ | note コメ | Threads views | Threads 能動 | フォロワー |", "|---|---|---|---|---|---|---|"]
+        L += ["", "## 推移（history.jsonl）", "", "| 集計日 | note PV | note スキ | note コメ | note 表示（直近7日） | note フォロワー | Threads views | Threads 能動 | Threads フォロワー |", "|---|---|---|---|---|---|---|---|---|"]
         for h in hist[-12:]:
-            hn, ht = h.get("note") or {}, h.get("threads") or {}
+            hn, ht, hd = h.get("note") or {}, h.get("threads") or {}, h.get("note_dashboard") or {}
             L.append(
                 f"| {h['date']} | {hn.get('pv', '—')} | {hn.get('like', '—')} | {hn.get('comment', '—')} "
+                f"| {hd.get('imp7', '—')} | {hd.get('followers', '—')} "
                 f"| {ht.get('views', '—')} | {ht.get('active', '—')} | {ht.get('followers', '—')} |"
             )
     return "\n".join(L) + "\n"
@@ -414,6 +483,7 @@ def main(as_json: bool, no_save: bool) -> None:
         "date": now.strftime("%Y-%m-%d"),
         "collected_at": now.strftime("%Y-%m-%d %H:%M JST"),
         "note": collect_note(),
+        "note_dashboard": collect_note_dashboard(),
         "threads": collect_threads(),
         "instagram": collect_instagram(),
     }
@@ -430,6 +500,14 @@ def main(as_json: bool, no_save: bool) -> None:
             click.echo(f"note   : PV {n['totals']['pv']} / スキ {n['totals']['like']} / コメント {n['totals']['comment']}（未返信 {unrep}）")
         else:
             click.echo(f"note   : ⚠️ {n.get('reason')}")
+        nd = snapshot["note_dashboard"]
+        if nd.get("ok"):
+            click.echo(f"note表示: 直近7日 {nd['last7']}（その前7日 {nd['prev7']}）/ 28日 {nd['total28']} / フォロワー {nd['followers']}")
+            for r in nd["recent"]:
+                if nd["median"] and r["impressions"] >= nd["median"] * 2:
+                    click.echo(f"         ★ {r['published']} 表示 {r['impressions']} PV {r['pv']} {r['title'][:24]}")
+        else:
+            click.echo(f"note表示: ⚠️ {nd.get('reason')}")
         if t.get("ok"):
             tt = t["totals"]
             click.echo(f"Threads: views {tt['views']} / like {tt['likes']} / 返信 {tt['replies']} / 能動 {tt['active']} / フォロワー {t['account']['followers']}")

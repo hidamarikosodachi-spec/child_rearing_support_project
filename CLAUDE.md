@@ -86,7 +86,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `note_clicks.py` — **SNS から note へ移った人数**（read-only）。note の統計では流入元が分からないので、SNS に貼る note へのリンクは `https://hidamari-kosodachi.com/go/<noteキー>?s=<ig|threads>` にする（D1 の `clicks` に記録して転送）。
 - `search_console.py` — Search Console の検索語・ページ・インデックス状況（read-only）。鍵 `.auth/gsc_service_account.json` が要る（手順 `docs/site/search_console_setup.md`）。
 - **`note_outreach_replies.py`** — **接触先からの返信を確認する**（read-only）。`note_comments_read.py` は自分の記事しか見ないため、他人の記事に付けたコメントへの返信が丸ごと抜けていた（2026-10-07 にオーナー指摘で発覚・17件中13件が未返信のまま放置されていた）。返信本文は `?parent_key=<コメントkey>` を付けないと取れない。**接触バッチの前に必ず回す**。
-- **`insights_all.py`** — note＋Threads＋Instagram を1回で集計し `docs/insights/dashboard.md` と `history.jsonl` を再生成。**セッション開始時と週次レビュー前に必ず回す**。
+- **`insights_all.py`** — note＋Threads＋Instagram を1回で集計し `docs/insights/dashboard.md` と `history.jsonl` を再生成。note の表示回数（日別・記事別）も入る（ブラウザで取るので 30 秒ほど長くかかる）。**セッション開始時と週次レビュー前に必ず回す**。
 
 **秘匿（gitignore 済）**: `.env`（API キー・Cloudflare トークン）、`.auth/`（note の storage_state／操作ログ／kill-switch `STOP_COMMENTS`）。
 
