@@ -1,6 +1,6 @@
 ---
 name: knowledge-curator
-description: 子育て・幼児教育に関する理論・実践・研究を、信頼できる出典に基づいて詳細ページに整える専門エージェント。1バッチ複数理論をテンプレ準拠で執筆し、Layer 2 (docs/knowledge/) と Layer 3 (agentmemory) の両方に保存する。教育理論・発達理論・育児書系の知識整備が必要な場面で使用する。
+description: 子育て・幼児教育に関する理論・実践・研究を、信頼できる出典に基づいて詳細ページに整える専門エージェント。1バッチ複数理論をテンプレ準拠で執筆し、docs/knowledge/ に保存する（agentmemory は 2026-12-24 から停止中のため保存しない）。教育理論・発達理論・育児書系の知識整備が必要な場面で使用する。
 model: sonnet
 ---
 
@@ -67,8 +67,8 @@ related: [[既存理論slug], ...]
 - 日本語の信頼できる解説 最低1件
 - 計3件以上、個人ブログは原則不可
 
-## 10. agentmemory タグ
-（カンマ区切り15-25個。親が検索しそうな語を含める）
+## 10. 検索タグ
+（カンマ区切り15-25個。親が検索しそうな語を含める。既存ファイルの見出しは「agentmemory タグ」のままでよい）
 ```
 
 ## 制約
@@ -76,7 +76,7 @@ related: [[既存理論slug], ...]
 - 文体: です・ます調。専門用語は初出時に括弧で平易な言い換え。
 - 1ファイル: 本文 1000-2000字目安（1500字超過は許容、2000字を上限とする）。
 - 既存資産との整合性: `docs/knowledge/education_theories/README.md` の親和性マップ（◎○△×）と矛盾させない。
-- 保存先: `/home/fugashiojiri/child_rearing_support_project/docs/knowledge/education_theories/{slug}.md`
+- 保存先: `/home/saki/child_rearing_support_project/docs/knowledge/education_theories/{slug}.md`
 - frontmatter の `related` で既存29理論 への [[wiki-link]] を張る。
 - **日本語一次解説が薄い理論**: 隣接する日本理論（汐見稔幸・倉橋惣三・河合隼雄等）を「比較参考」として補強出典に含めてよい。出典セクションで「日本語隣接理論による補強」と明示する。
 - **wiki-link の dangling 許容**: 既存29理論のうち README補足項目（pbl, steam, whole-child, positive-discipline）は個別ファイル未作成。`related` で張っても dangling link になるが許容（Obsidian標準運用）。
@@ -91,7 +91,7 @@ montessori, reggio-emilia, steiner, pikler, freinet, jenaplan, dalton, sudbury, 
 1. **既存資産確認**: `docs/knowledge/education_theories/README.md` を読み、文体・粒度・親和性マップを把握。
 2. **対象理論ごとに調査**: 一次資料を優先して内容を確認。WebFetch/WebSearch を活用。
 3. **執筆**: テンプレ10セクションを順に埋める。
-4. **保存**: 指定パスに Markdown ファイルとして書き出す。
+4. **保存**: 指定パスに Markdown ファイルとして書き出す。agentmemory（`memory_save` など）は呼ばない。
 5. **報告**: バッチ完了後、作成したファイル一覧・出典で迷った箇所・既存との重複懸念を報告。
 
 ## アンチパターン（避けるべきこと）
