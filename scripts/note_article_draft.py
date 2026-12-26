@@ -75,6 +75,9 @@ def md_to_html(md: str) -> str:
             flush(); out.append(f"<h2>{inline(line[3:])}</h2>")
         elif line.strip() == "---":
             flush(); out.append("<hr>")
+        elif line.strip() == "[TOC]":
+            # note の目次（見出しから自動で作られ、押すとその見出しへ移動する）
+            flush(); out.append("<table-of-contents></table-of-contents>")
         elif line.strip() == ">" or line.startswith("> "):
             if mode != "bq":
                 flush(); mode = "bq"

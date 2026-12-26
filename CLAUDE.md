@@ -59,7 +59,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ### スクリプト構成
 
 **note**
-- `note_article_draft.py` — 記事md → note 下書き（本文HTML貼付＋見出し画像）。公開はしない。
+- `note_article_draft.py` — 記事md → note 下書き（本文HTML貼付＋見出し画像）。公開はしない。原稿に `[TOC]` とだけ書いた行を置くと、note の目次（押すと見出しへ移動）が入る。
 - `note_article_update.py` — **公開済み記事のタイトル・本文を更新**（タイトルは公開後も変更できる）。**有料記事は `--paid`**（front-matter の `price` と `paywall_before`。`--paid-check` は投稿せずにラインの位置まで確かめる）。⚠️ 下書きに対して使うと公開される事故があったため、`status != published` なら下書き保存で止まる。
 - `note_comment_post.py` / `note_comments_read.py` / `note_discover.py` / `capture_note_session.py` — 接触コメント一式（後述のガードレール必須）。
 - `note_follow.py` — **フォロー（F-1・2026-11-29 オーナー GO）**。`candidates`（候補・read-only）／`run --date D [--commit]`（`docs/drafts/note_follows/D.json` の相手をスキ＋フォロー）／`status`（フォロー返し率）。**1日5人まで・読んだ相手だけ**・ログ `.auth/note_follow_log.jsonl`・kill-switch は `STOP_COMMENTS` 共用。
