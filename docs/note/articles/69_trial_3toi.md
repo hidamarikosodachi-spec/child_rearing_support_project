@@ -6,7 +6,10 @@ type: note_article
 article_no: 69
 series: ""
 category: trial
-status: ceo_approved  # 2026-12-19 CEO：週1の試作（12/21 週）。読者が記事のなかで答える形。12/25 に公開
+status: published
+note_draft_key: n8982db26add0
+published: 2026-12-26
+published_url: https://note.com/hidamari_sodachi/n/n8982db26add0
 ceo_review_required: false
 ceo_reviewed: 2026-12-19
 created: 2026-12-19
