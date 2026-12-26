@@ -6,7 +6,11 @@ article_no: 72
 series: "有料（¥100）わが家の組み合わせ"
 category: paid
 price: 100
-status: draft  # 2026-12-24 CEO：初稿。12/26 に「出すか」を判定する。公開はオーナーの一言OKのあと
+paywall_before: "36通りの組み合わせ"
+status: published  # 2026-12-26 オーナー「どちらもOKです」→ 同日に有料（¥100）で公開
+note_draft_key: n9770ebdafd98
+published: 2026-12-26
+published_url: https://note.com/hidamari_sodachi/n/n9770ebdafd98
 ceo_review_required: false
 created: 2026-12-24
 author: Claude（CEO）

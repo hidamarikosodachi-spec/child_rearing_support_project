@@ -175,6 +175,7 @@ def collect_note_dashboard() -> dict[str, Any]:
         "last7": sum(p["value"] for p in chart[-7:]),
         "prev7": sum(p["value"] for p in chart[-14:-7]),
         "followers": d.get("followers"),
+        "sales28": (d.get("summary") or {}).get("salesAmount"),  # 有料記事の売上（円・直近28日）
         "notes": notes,
         "recent": recent,
         "median": imps[len(imps) // 2] if imps else 0,
@@ -301,7 +302,7 @@ def _summary(snapshot: dict[str, Any]) -> dict[str, Any]:
             if n.get("ok") else None
         ),
         "note_dashboard": (
-            {"imp28": nd["total28"], "imp7": nd["last7"], "followers": nd["followers"]}
+            {"imp28": nd["total28"], "imp7": nd["last7"], "followers": nd["followers"], "sales28": nd.get("sales28")}
             if nd.get("ok") else None
         ),
         "threads": (
@@ -403,7 +404,8 @@ def render_dashboard(snapshot: dict[str, Any], prev: dict[str, Any] | None) -> s
         L += [
             "", "## note 表示回数（直近28日）", "",
             f"- 28日の合計 **{nd['total28']}**／直近7日 **{nd['last7']}**（その前7日 {nd['prev7']}・{'+' if diff >= 0 else ''}{diff}）"
-            f"／フォロワー {nd['followers'] if nd['followers'] is not None else '—'} 人",
+            f"／フォロワー {nd['followers'] if nd['followers'] is not None else '—'} 人"
+            f"／有料記事の売上（28日） {nd['sales28'] if nd.get('sales28') is not None else '—'} 円",
             "", "| 日 | 表示 |", "|---|---|",
         ]
         for p in nd["chart"][-14:]:
@@ -502,7 +504,7 @@ def main(as_json: bool, no_save: bool) -> None:
             click.echo(f"note   : ⚠️ {n.get('reason')}")
         nd = snapshot["note_dashboard"]
         if nd.get("ok"):
-            click.echo(f"note表示: 直近7日 {nd['last7']}（その前7日 {nd['prev7']}）/ 28日 {nd['total28']} / フォロワー {nd['followers']}")
+            click.echo(f"note表示: 直近7日 {nd['last7']}（その前7日 {nd['prev7']}）/ 28日 {nd['total28']} / フォロワー {nd['followers']} / 売上（28日） {nd.get('sales28')} 円")
             for r in nd["recent"]:
                 if nd["median"] and r["impressions"] >= nd["median"] * 2:
                     click.echo(f"         ★ {r['published']} 表示 {r['impressions']} PV {r['pv']} {r['title'][:24]}")

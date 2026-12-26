@@ -9,6 +9,13 @@
     LD_LIBRARY_PATH=... .venv/bin/python scripts/note_article_update.py <article.md> --key nXXXX
     ... --title-only     # 本文はさわらずタイトルだけ直す
 
+有料記事（2026-12-26 追加・オーナーの了承がある時だけ）:
+  front-matter に `price: 100` と `paywall_before: "36通りの組み合わせ"`（この見出しの直前から有料）を書き、
+    ... note_article_update.py <article.md> --key nXXXX --publish --tags --paid-check   # 投稿せずにラインの位置まで確かめる
+    ... note_article_update.py <article.md> --key nXXXX --publish --tags --paid         # 有料で公開
+  公開設定で「有料」を選ぶ → 価格を入れる → 「有料エリア設定」→ 見出しの直前の「ラインをこの場所に変更」→「投稿する」。
+  返金申請の受け付け・セールは触らない（既定のまま）。`--paid` を付けなければ、price があっても無料で出ることはなく止まる。
+
 注意:
   - 本文を差し替えると note 側の自動ハッシュタグが再生成されることがあるので、更新後に確認する。
   - User-Agent を Mac Chrome にしないと editor.note.com の API が通らない（note_article_draft.py と同じ）。
@@ -33,10 +40,24 @@ def main() -> None:  # noqa: C901
                     help="下書きを公開する（オーナーの了承がある時だけ付ける）")
     ap.add_argument("--tags", action="store_true",
                     help="front-matter の note_tags を公開設定のハッシュタグ欄に入れる（既存タグに無いものだけ）")
+    ap.add_argument("--paid", action="store_true",
+                    help="有料で公開する（front-matter の price と paywall_before を使う。オーナーの了承がある時だけ）")
+    ap.add_argument("--paid-check", action="store_true",
+                    help="有料の設定とラインの位置まで進めて、投稿せずに止める")
     a = ap.parse_args()
 
     title, body_html, tags, _thumb = load(a.article)
     print(f"title: {title}")
+    fm = a.article.read_text(encoding="utf-8").split("---", 2)[1]
+    pm = re.search(r"^price: *(\d+)", fm, re.M)
+    wm = re.search(r'^paywall_before: *"?(.+?)"?\s*$', fm, re.M)
+    price = int(pm.group(1)) if pm else None
+    paywall_before = wm.group(1).strip() if wm else None
+    paid = a.paid or a.paid_check
+    if paid and not (price and paywall_before):
+        sys.exit("有料で出すには front-matter に price と paywall_before が要ります")
+    if price and a.publish and not paid:
+        sys.exit(f"この原稿は price: {price} の有料記事です。--paid（または --paid-check）を付けてください。無料では出しません")
 
     from playwright.sync_api import sync_playwright
 
@@ -118,6 +139,44 @@ def main() -> None:  # noqa: C901
                     box_in.fill(tg.lstrip("#"))
                     pg.keyboard.press("Enter")
                     pg.wait_for_timeout(700)
+            if paid:
+                lb = pg.locator("label[for='paid']").first
+                lb.scroll_into_view_if_needed()
+                lb.click()
+                pg.wait_for_timeout(1500)
+                pin = pg.locator("input[placeholder='300']").first
+                pin.click()
+                pg.keyboard.press("Control+A")
+                pg.keyboard.type(str(price))
+                pg.wait_for_timeout(800)
+                if pin.input_value() != str(price):
+                    sys.exit(f"価格を入れられませんでした（欄の値: {pin.input_value()}）。投稿せずに止めます")
+                pg.get_by_role("button", name="有料エリア設定").first.click()
+                pg.wait_for_timeout(5000)
+                # 「ラインをこの場所に変更」のうち、すぐ下が paywall_before の見出しであるものを押す
+                moved = pg.evaluate(
+                    """(head) => { const norm = t => (t || '').trim();
+                    const bs = [...document.querySelectorAll('button')].filter(b => /ラインをこの場所に変更|このラインより先を有料にする/.test(b.innerText));
+                    const hit = bs.filter(b => { const n = b.parentElement.nextElementSibling; return n && norm(n.innerText) === head; });
+                    if (hit.length !== 1) return 'NG:' + hit.length;
+                    if (!/このラインより先/.test(hit[0].innerText)) hit[0].click();
+                    return 'OK'; }""", paywall_before)
+                if moved != "OK":
+                    sys.exit(f"有料ラインを置く見出し「{paywall_before}」が1か所に決まりません（{moved}）。投稿せずに止めます")
+                pg.wait_for_timeout(2000)
+                line = pg.evaluate(
+                    """() => { const b = document.querySelector('#paywall-line'); if (!b) return null;
+                    const pv = b.parentElement.previousElementSibling, nx = b.parentElement.nextElementSibling;
+                    let free = 0, e = b.parentElement.previousElementSibling;
+                    while (e) { if (!e.querySelector('button')) free += (e.innerText || '').length; e = e.previousElementSibling; }
+                    return {prev: pv ? pv.innerText.trim().slice(-60) : '', next: nx ? nx.innerText.trim().slice(0, 60) : '', free: free}; }""")
+                print(f"価格: {price}円 ／ 有料ライン: {line}")
+                if not line or line["next"] != paywall_before:
+                    sys.exit("有料ラインが見出しの直前にありません。投稿せずに止めます")
+                if a.paid_check:
+                    pg.screenshot(path=str(Path(__file__).resolve().parent.parent / ".auth" / "paid_check.png"))
+                    print("--paid-check：ここで止めます（投稿していません）。")
+                    return
             btn = pg.get_by_role("button", name=re.compile("更新する|投稿する")).first
             box = btn.bounding_box()
             pg.mouse.click(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
@@ -125,6 +184,13 @@ def main() -> None:  # noqa: C901
 
             d = ctx.request.get(f"https://note.com/api/v3/notes/{a.key}").json()["data"]
             print(f"status: {d.get('status')} | title: {d.get('name')}")
+            if paid:
+                # 著者としてログインした状態では全文が返る。読者に見える範囲は、ログインしていない状態で確かめる。
+                anon = b.new_context(user_agent=UA)
+                ad = anon.request.get(f"https://note.com/api/v3/notes/{a.key}").json()["data"]
+                seen = re.sub(r"<[^>]+>", "", ad.get("body") or "")
+                print(f"price: {ad.get('price')} | ログインしていない読者に見える本文: {len(seen)}字（末尾: {seen[-30:]}）")
+                anon.close()
             print(f"hashtags: {[h.get('hashtag',{}).get('name') for h in (d.get('hashtag_notes') or [])]}")
             for e in errors:
                 print("  [API エラー]", e)
