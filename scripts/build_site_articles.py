@@ -181,13 +181,13 @@ TOPBAR = """  <header class="top">
   </header>"""
 FOOTER = """  <footer>
     <p><a href="/">トップ</a> ・ <a href="/kosodachi/">読みもの</a> ・ <a href="/kosodachi/all">すべての読みもの</a> ・
-      <a href="/soudan/">頼れる相談先</a> ・ <a href="/matcher/">こそだちタイプ診断</a> ・
+      <a href="/soudan/">頼れる相談先</a> ・ <a href="/matcher/">タイプ診断</a> ・
       <a href="/about/">このサイトについて</a> ・
       <a href="https://note.com/hidamari_sodachi" target="_blank" rel="noopener">note の連載</a> ・
       <a href="/privacy/">プライバシーについて</a></p>
-    <p style="margin-top:10px">このサイトの記事は、教育・発達に関する複数の考え方をもとにした読みものです。
+    <p style="margin-top:10px">このサイトの読みものと診断は、教育・発達に関する複数の考え方をもとにしています。
       医療・心理の診断や治療にかわるものではありません。
-      気がかりが強いときは、地域の子育て支援センターや小児科にご相談ください。</p>
+      気がかりが強いときは、地域の保健センター、子育て支援センター、小児科にご相談ください。</p>
   </footer>"""
 SEARCH_JS = """<script type="module">
 // 困りごとの言葉で読みものをさがす（articles.json を読んで、その場で絞る）
@@ -284,7 +284,7 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
 {body}
   <div class="cta">
     <b>わが家のこそだちタイプ診断</b>
-    <p>18問・約3分。お名前もメールアドレスもいりません。<br>子育てのかたちを、8つの風景にしてお返しします。</p>
+    <p>18問・約3分。お名前もメールアドレスもいりません。<br>わが家の子育てが、8つのタイプのどれに近いかをお返しします。</p>
     <a href="/matcher/">診断をはじめる</a>
   </div>
 """ + FOOTER + """
@@ -378,7 +378,7 @@ def main() -> None:
         rel = [x for x in by_date if x["slug"] != a["slug"] and x["category"] == a["category"]][:3]
         block = ('  <div class="cta">\n    <b>わが家のこそだちタイプ診断</b>\n'
                  '    <p>18問・約3分。お名前もメールアドレスもいりません。<br>'
-                 '子育てのかたちを、8つの風景にしてお返しします。</p>\n'
+                 'わが家の子育てが、8つのタイプのどれに近いかをお返しします。</p>\n'
                  '    <a href="/matcher/">診断をはじめる</a>\n  </div>\n')
         block += ("  <h2>つづけて読むなら</h2>\n" + rows(rel) + "\n") if rel else ""
         block += ('  <div class="boxnote"><p>読むより、誰かに話したいときは、<a href="/soudan/">頼れる相談先</a>もあります。'
@@ -499,7 +499,7 @@ def main() -> None:
         render_index(
             title="子育ての考え方を、親のことばに",
             page_title="0〜6歳の子育ての読みものとタイプ診断",
-            lead="0〜6歳の子と過ごす人のための、ちいさな読みものの部屋です。困っていることから、2〜3分で読めます。",
+            lead="0〜6歳の子どもと過ごすパパ・ママのための、ちいさな読みものの部屋です。困っていることから、2〜3分で読めます。",
             body=top_body, canonical=f"{SITE}/", script=SEARCH_JS,
             og="https://hidamari-kosodachi.com/og/matcher.png"), encoding="utf-8")
 

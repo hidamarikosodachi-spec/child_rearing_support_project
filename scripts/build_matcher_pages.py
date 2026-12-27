@@ -91,23 +91,23 @@ def page(t: dict, types: dict, order: list, disc: str) -> str:
 {ease}
   <h2>明日、ひとつだけ試すなら</h2>
   <div class="card"><p style="margin:0">{e(t['tomorrow'])}</p></div>
-  <h2>ちがう風景の人と、一緒に育てるとき</h2><p>{e(t['withOthers'])}</p>
+  <h2>ちがうタイプの人と、一緒に育てるとき</h2><p>{e(t['withOthers'])}</p>
   <h2>となりに置いてみる考え方</h2>
 {theories}
   <div class="card" style="margin-top:24px">
-    <p><b>自分の風景を知りたい方へ</b></p>
-    <p class="note">18問・約3分。お名前もメールアドレスも必要ありません。</p>
+    <p><b>自分のタイプを知りたい方へ</b></p>
+    <p class="note">18問・約3分。お名前もメールアドレスもいりません。</p>
     <a class="btn" href="../">診断をはじめる</a>
   </div>
-  <h2>ほかの7つの風景</h2>
+  <h2>ほかの7つのタイプ</h2>
 {others}
   <p style="margin-top:14px"><a href="../types">8つのタイプの一覧を見る</a></p>
   <footer>
     <p>ひだまりこそだち — 子育ての考え方を、親のことばに。<br>
       <a href="https://note.com/hidamari_sodachi" target="_blank" rel="noopener">note</a> ・
-      <a href="../../privacy/">プライバシーについて</a> ・ <a href="../">診断</a></p>
-    <p style="margin-top:10px">この診断は、教育・発達に関する複数の理論をもとにした読みものです。医療・心理の診断ではありません。
-      気がかりが強いときは、地域の子育て支援センターや小児科にご相談ください。</p>
+      <a href="../../privacy/">プライバシーについて</a> ・ <a href="../">タイプ診断</a></p>
+    <p style="margin-top:10px">このサイトの読みものと診断は、教育・発達に関する複数の考え方をもとにしています。医療・心理の診断や治療にかわるものではありません。
+      気がかりが強いときは、地域の保健センター、子育て支援センター、小児科にご相談ください。</p>
   </footer>
 </div>
 </body>

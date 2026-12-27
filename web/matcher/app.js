@@ -132,14 +132,14 @@ function renderResult(r) {
 
   // まんなかの軸がある場合は、近いタイプも併記する（無理に1つへ寄せない）
   if (r.near.length === 3) {
-    $("tneutral").innerHTML = `<div class="card"><p class="note">3つの軸がどれも<b>まんなか</b>でした。
-      その時々で形を変えているか、いまはまだ決めかねている時期なのかもしれません。
+    $("tneutral").innerHTML = `<div class="card"><p class="note">3つの見方が、どれも<b>まんなか</b>でした。
+      あなたは、その時々で関わり方を変えているか、いまはまだ決めかねている時期なのかもしれません。
       いちばん近いのは <b>${t.label}</b> ですが、${r.near.map((n) => `<b>${TYPES[n.key].label}</b>`).join("・")}
-      の景色も、きっと思い当たるところがあります。</p></div>`;
+      の説明にも、思い当たるところがあるかもしれません。</p></div>`;
   } else if (r.near.length) {
     const others = r.near.map((n) => `<b>${TYPES[n.key].label}</b>`).join("・");
     $("tneutral").innerHTML = `<div class="card"><p class="note">
-      ${r.near.map((n) => AXES[n.axis].name).join("・")}が<b>まんなか</b>でした。
+      ${r.near.map((n) => "「" + AXES[n.axis].name + "」").join("と")}が<b>まんなか</b>でした。
       あなたは <b>${t.label}</b> と ${others} のあいだにいます。${r.near.length === 1 ? "どちらも" : "どれも"}読んでみてください。</p></div>`;
   } else {
     $("tneutral").innerHTML = "";
