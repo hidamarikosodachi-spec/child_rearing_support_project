@@ -51,7 +51,7 @@ matcher_url: https://hidamari-kosodachi.com/matcher/
 
 今日は、そんな朝について、倉橋惣三さんの考え方をご紹介します。
 
-パパ・ママの関わり方には、8つの形があります。わが家がどの形に近いかは、[3つの問いに答えるかんたん診断（30秒）](https://hidamari-kosodachi.com/matcher/quick/?utm_source=note&utm_campaign=type_lead)で、先に見ることもできます。
+ひだまりこそだちは、パパ・ママの関わり方を、8つのタイプに分けています。わが家がどのタイプに近いかは、[3つの問いに答えるかんたん診断（30秒）](https://hidamari-kosodachi.com/matcher/quick/?utm_source=note&utm_campaign=type_lead)で、先に見ることもできます。
 
 **今日の子育てヒント：「どっちにする？」の前に、「今日はどんな気分？」と一度きいてみる。**
 

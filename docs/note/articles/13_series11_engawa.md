@@ -47,7 +47,7 @@ matcher_url: https://hidamari-kosodachi.pages.dev/matcher/
 
 今日は、子どもを待つ場所をつくってきた「縁側タイプ」の関わり方について、ボウルビィさんの「安全基地」という考え方と一緒にご紹介します。
 
-パパ・ママの関わり方には、8つの形があります。わが家がどの形に近いかは、[3つの問いに答えるかんたん診断（30秒）](https://hidamari-kosodachi.com/matcher/quick/?utm_source=note&utm_campaign=type_lead)で、先に見ることもできます。
+ひだまりこそだちは、パパ・ママの関わり方を、8つのタイプに分けています。わが家がどのタイプに近いかは、[3つの問いに答えるかんたん診断（30秒）](https://hidamari-kosodachi.com/matcher/quick/?utm_source=note&utm_campaign=type_lead)で、先に見ることもできます。
 
 **今日の子育てヒント：子どもが遊んでいる隣で、コーヒーを座って飲んでみる。**
 

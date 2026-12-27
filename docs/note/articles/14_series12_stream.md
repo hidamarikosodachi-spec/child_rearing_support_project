@@ -48,7 +48,7 @@ matcher_url: https://hidamari-kosodachi.com/matcher/
 
 今日は、子どもの遊びにとことん付き合える「小川タイプ」の関わり方について、幼児教育者の倉橋惣三さんと、教育学者の汐見稔幸さんの考え方と一緒にご紹介します。
 
-パパ・ママの関わり方には、8つの形があります。わが家がどの形に近いかは、[3つの問いに答えるかんたん診断（30秒）](https://hidamari-kosodachi.com/matcher/quick/?utm_source=note&utm_campaign=type_lead)で、先に見ることもできます。
+ひだまりこそだちは、パパ・ママの関わり方を、8つのタイプに分けています。わが家がどのタイプに近いかは、[3つの問いに答えるかんたん診断（30秒）](https://hidamari-kosodachi.com/matcher/quick/?utm_source=note&utm_campaign=type_lead)で、先に見ることもできます。
 
 **今日の子育てヒント：寝る時間か夕飯の時間、「ここは動かさない」時間を1つだけ決めてみる。**
 
