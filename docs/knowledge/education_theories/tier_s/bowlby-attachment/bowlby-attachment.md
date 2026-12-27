@@ -75,6 +75,12 @@ related_books_list:
 tags: [Tier_S, アタッチメント, 愛着, ボウルビィ, 安全基地, 内的作業モデル, 敏感性, 4類型, 分離不安, 後追い, 夜泣き]
 ---
 
+> ⚠️ **訂正（2026-12-27・Europe PMC の抄録：Tronick & Cohn 1989, Child Development 60(1):85-92／Tronick 1989, American Psychologist 44(2):112-119）**
+> - Tronick & Cohn 1989 が示したのは、母子54組（3・6・9か月）で「動きが噛み合っている時間の割合は小さい」こと。**「応答的に関われている割合が3分の1あれば安定型愛着は育つ」は、この2本の抄録では確かめられない**。記事では使わない（同じ記述が controversies.md・deep_dive.md・persona_application.md にもある）。
+> - 「rupture and repair」は Tronick の用語ではない。Tronick は miscoordination／interactive errors と reparation と書いている。
+> - Tronick 1989 の言い方は「ずれがたびたび修復され、負の感情が正の感情に変わる経験が、よい発達と結びつくかもしれない」。「修復こそが安定型愛着を作ると分かっている」とは書いていない。
+
+
 # ボウルビィ アタッチメント理論（あいちゃくりろん／Attachment Theory）
 
 ## 1. 一行サマリ

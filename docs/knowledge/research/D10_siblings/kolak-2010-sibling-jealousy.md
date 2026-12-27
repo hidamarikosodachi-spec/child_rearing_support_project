@@ -33,6 +33,11 @@ critique_included: true
 cultural_caveat: "米国・サンプル35家族と小規模、再現が必要"
 ---
 
+> ⚠️ **訂正（2026-12-27・Crossref と OpenAlex の書誌で照合）**
+> - 発表年は **2011年**（Infant and Child Development 20(2), 213-226・2011年3月発行。著作権表示が2010）。ファイル名と下の「2010」は古い。
+> - 抄録に、参加した35家族の国は書かれていない（著者の所属は College of Charleston とミシガン大学）。
+
+
 # 幼児期のきょうだい嫉妬と長期予測（Kolak & Volling, 2010）
 
 ## 200-500字要約

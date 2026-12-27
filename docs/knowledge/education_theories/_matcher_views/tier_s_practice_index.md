@@ -11,6 +11,10 @@ related: [[tier_s_overview]], [[tier_s_axis_mapping]], [[tier_s_persona_matrix]]
 tags: [matcher_view, Tier_S, 実践シーン, 横断, 比較, 声かけ, イヤイヤ期, 癇癪, きょうだいげんか, 夜泣き]
 ---
 
+> ⚠️ **訂正（2026-12-27・HealthyChildren.org の記事 “How to Ease Your Child's Separation Anxiety” で照合）**
+> - シーン16 の「隠れて去ると分離不安が長引く」「別れより再会が大切」は、ボウルビィさんの著作でも研究でも確かめられていない。記事に「愛着理論では〜とされています」と書かない。確かめられたのは、AAP の保護者向け記事にある「短い決まったあいさつ・毎日同じやり方・迎えの約束を守る」まで。
+
+
 # Tier S 7理論 実践シーン横断インデックス
 
 > 目的: 0-6 歳の典型的な家庭シーン 18 場面で、Tier S 7 理論がそれぞれ何を示唆するかを並列に並べる。

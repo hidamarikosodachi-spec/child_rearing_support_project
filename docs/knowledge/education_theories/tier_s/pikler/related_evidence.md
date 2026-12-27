@@ -10,6 +10,12 @@ last_reviewed: 2026-05-14
 tags: [Tier_S, ピクラー, 論文要約, エビデンス, 感受性, 介入研究, 運動発達]
 ---
 
+> ⚠️ **訂正（2026-12-27・OpenAlex の抄録と Wikipedia 英語版で照合）**
+> - §1 の書誌が違う。*Friedliche Babys, zufriedene Mütter* は保護者向けの育児書で、運動発達の記録ではない。運動発達の論文は Pikler, E. (1972). Data on gross motor development of the infant. *Early Child Development and Care*, 1(3), 297-310.
+> - 「722名」「到達順序は標準と同じ」「歩行開始の中央値 約13.5か月」は、取得できた抄録では確かめられなかった。本文を入手して照合するまで、記事に数字として書かない。
+> - Bakermans-Kranenburg 2003 の結果は、抄録では「回数がほどほど（moderate number of sessions）で、行動にはっきり焦点をしぼった取り組みがもっとも効果的」。「短いほどよい」とは書かない。
+
+
 # ピクラー・アプローチ 関連論文要約
 
 このページは [[pikler]] の補助資料です。ピクラー・アプローチを **直接または間接的に** 支える、あるいは批判する主要論文 12 本を要約します。
