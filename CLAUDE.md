@@ -54,6 +54,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 | 自前サイト記事 | `docs/site/articles/*.md` に未来日付 | GitHub Actions が毎朝 06:21 JST | 自動（予約公開）。**2026-12-26 から新しい記事は書かない**（オーナー了承・診断の受け皿としては残す） |
 
 - **`--commit` 無しは dry-run**。これが実質のテスト。
+- **毎日 20:00 に自動実行がある（2026-12-29 オーナー指示）**。systemd のタイマー `hidamari-daily.timer` が `scripts/auto_daily.sh` を呼び、`docs/ops/auto_daily_prompt.md` のとおりに「note の公開・期日の判定・在庫が切れそうなときの原稿・長官との作戦会議・報告」を行う。**接触コメント・フォローは自動実行ではやらない**。報告は `docs/tasks/auto_reports/YYYY-MM-DD.md`。**セッション開始時に、前回から後の報告を読み、失敗があれば冒頭で知らせる**。PC か WSL が止まっている日は動かない。
 - **Claude はセッションが開いている時しか動けない**。「何時に公開」という約束はしない（2026-10-03 に実際に落とした）。時刻ではなく「その日に開いたら出す」で設計する。
 
 ### スクリプト構成
