@@ -9,6 +9,7 @@
 
 使い方:
   note_follow.py candidates            # 候補を出す（read-only）
+  note_follow.py candidates --magazine madbd3e2cc8fe   # マガジンに載っている書き手から出す（2026-12-29）
   note_follow.py run --date YYYY-MM-DD [--commit]
   note_follow.py status                # フォロー返し率（read-only）
 
@@ -101,13 +102,22 @@ def cli() -> None:
 
 @cli.command(help="フォロー候補を出す（read-only）。")
 @click.option("--limit", default=20)
-def candidates(limit: int) -> None:
+@click.option("--magazine", default=None, help="マガジンの key。タグの代わりに、そのマガジンの書き手から出す。")
+@click.option("--pages", default=3, help="マガジンを何ページ読むか（1ページ100本）。")
+def candidates(limit: int, magazine: str | None, pages: int) -> None:
     done = _followed_names()
     seen: set[str] = set()
     rows = []
-    for tag in TAGS:
+    if magazine:
+        sources = [(f"magazine p{p}", f"https://note.com/api/v1/magazines/{magazine}/notes?page={p}")
+                   for p in range(1, pages + 1)]
+    else:
+        sources = [(t, "https://note.com/api/v3/hashtags/" + urllib.parse.quote(t) + "/notes?page=1") for t in TAGS]
+    # マガジンからは、500人以上をフォローしている大量フォロー型を外す（読者にならない・12/26 の数え）。
+    fg_max = 499 if magazine else 5000
+    for tag, src in sources:
         try:
-            data = _get("https://note.com/api/v3/hashtags/" + urllib.parse.quote(tag) + "/notes?page=1")
+            data = _get(src)
         except Exception as exc:  # noqa: BLE001
             click.echo(f"[warn] {tag}: {exc}", err=True)
             continue
@@ -122,7 +132,7 @@ def candidates(limit: int) -> None:
                 continue
             fw, fg = c.get("followerCount") or 0, c.get("followingCount") or 0
             # 小さめで、自分からもフォローする書き手（フォロー返しが起きやすい）。業者・大手は外す。
-            if c.get("isFollowing") or not (10 <= fw <= 1500) or fg < fw * 0.4 or fg > 5000:
+            if c.get("isFollowing") or not (10 <= fw <= 1500) or fg < fw * 0.4 or fg > fg_max:
                 continue
             rows.append((u, c.get("nickname"), fw, fg, c.get("isFollowed"), n.get("name"),
                          f"https://note.com/{u}/n/{n.get('key')}", (n.get("body") or "")[:70]))
