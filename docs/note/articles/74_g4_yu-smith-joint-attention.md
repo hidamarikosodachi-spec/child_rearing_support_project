@@ -8,7 +8,10 @@ series: "研究（毎日1本）"
 category: research
 genre: G4
 tone: T2
-status: ceo_approved  # 2026-12-26 CEO：PMC の著者原稿（PMC5387765）の全文で照合して作成。12/29 に公開
+status: published  # 2026-12-26 CEO：PMC の著者原稿（PMC5387765）の全文で照合して作成。12/29 に公開
+note_draft_key: ncdabea90d8b9
+published: 2026-12-29
+published_url: https://note.com/hidamari_sodachi/n/ncdabea90d8b9
 ceo_review_required: false
 ceo_reviewed: 2026-12-26
 created: 2026-12-26
@@ -105,6 +108,8 @@ YuさんとSmithさんは、親が同じものを見ることのほかに、親�
 0〜6歳の子どもと過ごすパパ・ママへ、毎日ひとつ、子育ての研究を暮らしの言葉にしてお届けしています。よかったら、フォローして次の記事も読みに来てくださいね。
 
 自分に合う関わり方を知りたい方には、[わが家のこそだちタイプ診断（18問・約3分）](https://hidamari-kosodachi.com/matcher/)もご用意しています。
+
+パパとママで子育てのやり方がちがうと感じている方には、有料の記事（100円）[夫婦で子育てのやり方がちがうときは？](https://note.com/hidamari_sodachi/n/n9770ebdafd98)もあります。
 
 ---
 
