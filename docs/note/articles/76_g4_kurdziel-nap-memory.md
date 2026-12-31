@@ -8,7 +8,10 @@ series: "研究（毎日1本）"
 category: research
 genre: G4
 tone: T2
-status: ceo_approved  # 2026-12-29 CEO：Europe PMC の抄録で照合して作成。本文は未入手（PMC は XML での本文の配布なし）。抄録に数字は無いので、本文にも数字を書いていない。12/31 に公開
+status: published
+note_draft_key: n436cce056cd2
+published: 2026-12-31
+published_url: https://note.com/hidamari_sodachi/n/n436cce056cd2
 ceo_review_required: false
 ceo_reviewed: 2026-12-29
 created: 2026-12-29
