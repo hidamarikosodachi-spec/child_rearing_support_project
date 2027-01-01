@@ -8,7 +8,10 @@ series: "研究（毎日1本）"
 category: research
 genre: G4
 tone: T2
-status: ceo_approved  # 2026-12-30 CEO：PMC の著者原稿（PMC6424657）の全文で照合して作成。1/1 に公開
+status: published
+note_draft_key: n77cdb0592400
+published: 2027-01-01
+published_url: https://note.com/hidamari_sodachi/n/n77cdb0592400
 ceo_review_required: false
 ceo_reviewed: 2026-12-30
 created: 2026-12-30
@@ -16,7 +19,7 @@ author: Claude（CEO）
 note_tags: [子育ての悩み, 子育て, 育児, 4歳, 5歳, お手伝い, 声かけ, 育児のヒント, 子育て研究]
 eyecatch_title: "お手伝いで牛乳を|こぼしてしまったら？"
 eyecatch_tag: "4〜5歳｜お手伝いの頼み方"
-eyecatch_scene: "日本の家庭の朝の食卓。画面の右半分に、5歳ごろの子どもが食卓のそばに立ち、無地の白い布で、食卓の上に少しこぼれた牛乳をふいている。そのとなりで、父親がひざを曲げて子どもと同じ目の高さになり、おだやかな顔で、もう1枚の無地の布を持っている。親子とも全身が見える。食卓には、無地の白いコップがひとつと、無地の白い陶器の水さしがひとつある。牛乳パックや袋は置かない。画面の左下は木の床だけで、何も置かれていない。絵に文字・数字・ロゴ・キャラクターは一切入れない。子どもは長そでの服と長ズボンをきちんと着ている。"
+eyecatch_scene: "日本の家庭の朝の食卓。画面の右半分に、5歳ごろの子どもが食卓のそばに立ち、無地の白い布で、食卓の上に少しこぼれた牛乳をふいている。そのとなりで、父親がひざを曲げて子どもと同じ目の高さになり、おだやかな顔で、もう1枚の無地の布を持っている。親子とも全身が見える。食卓には、無地の白いコップがひとつと、無地の白い陶器の水さしがひとつある。牛乳パックや袋は置かない。背景は白い壁と窓だけで、台所の棚や調理台、袋・箱・びん・電化製品は写さない。画面の左下は木の床だけで、何も置かれていない。絵に文字・数字・ロゴ・キャラクターは一切入れない。子どもは長そでの服と長ズボンをきちんと着ている。"
 source:
   - Foster-Hanson E, Cimpian A, Leshin RA, Rhodes M. Asking children to "be helpers" can backfire after setbacks. Child Development 91(1):236-248 (2020). DOI 10.1111/cdev.13147（2026-12-30 PMC6424657 の著者原稿の全文で照合）
   - Bryan CJ, Master A, Walton GM. "Helping" versus "being a helper". Child Development 85(5):1836-1842 (2014). DOI 10.1111/cdev.12244（2026-12-30 Europe PMC の抄録で照合。本文は未入手）
