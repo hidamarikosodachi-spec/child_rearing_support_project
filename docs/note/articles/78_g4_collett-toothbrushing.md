@@ -8,7 +8,10 @@ series: "研究（毎日1本）"
 category: research
 genre: G4
 tone: T2
-status: ceo_approved  # 2026-12-31 CEO：PMC の著者原稿（PMC5828507）の全文で照合して作成。1/2 に公開
+status: published
+note_draft_key: n1539165bc90d
+published: 2027-01-02
+published_url: https://note.com/hidamari_sodachi/n/n1539165bc90d
 ceo_review_required: false
 ceo_reviewed: 2026-12-31
 created: 2026-12-31
@@ -16,7 +19,7 @@ author: Claude（CEO）
 note_tags: [子育ての悩み, 子育て, 育児, 2歳, 3歳, 歯磨き, 仕上げみがき, 育児のヒント, 子育て研究]
 eyecatch_title: "歯磨きを嫌がる夜は、|どうしたらいい？"
 eyecatch_tag: "1歳半〜5歳｜パパ・ママがみがく時間"
-eyecatch_scene: "日本の家庭の夜の居間。画面の右半分に、2歳ごろの子どもが、床に座った母親のひざの上に座り、口をきゅっと閉じて、少し横を向いている。母親は無地の小さな子ども用の歯ブラシを手に持ち、子どもの口には入れずに、おだやかな顔で子どもの顔を見ている。親子とも全身が見える。部屋は、あたたかい色の明かりがついている。画面の左下は木の床だけで、何も置かれていない。絵に文字・数字・ロゴ・キャラクターは一切入れない。歯磨き粉のチューブや箱は置かない。子どもは長そでと長ズボンの無地のパジャマをきちんと着ている。母親は長そでの服と長ズボンを着ている。"
+eyecatch_scene: "日本の家庭の夜の居間。画面の右半分に、2歳ごろの子どもが、床に座った母親のひざの上に座り、口をきゅっと閉じて、少し横を向いている。母親は無地の小さな子ども用の歯ブラシを手に持ち、子どもの口には入れずに、おだやかな顔で子どもの顔を見ている。親子とも全身が見える。部屋は、あたたかい色の明かりがついている。画面の左下は木の床だけで、何も置かれていない。絵に文字・数字・ロゴ・キャラクターは一切入れない。歯磨き粉のチューブや箱は置かない。背景は白い壁と窓だけで、棚・袋・箱・びん・電化製品は写さない。子どもは長そでと長ズボンの無地のパジャマをきちんと着ている。母親は長そでの服と長ズボンを着ている。"
 source:
   - Collett BR, Huebner CE, Seminario AL, Wallace E, Gray KE, Speltz ML. Observed child and parent toothbrushing behaviors and child oral health. International Journal of Paediatric Dentistry 26(3):184-192 (2016). DOI 10.1111/ipd.12175（2026-12-31 PMC5828507 の著者原稿の全文で照合。採点項目を並べた図1だけは読めていない）
 target_chars: 1200-1800

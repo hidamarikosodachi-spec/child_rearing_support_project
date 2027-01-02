@@ -10,7 +10,7 @@ related: [[type_system_v1]] [[dashboard]] [[backlog]]
 > **自動生成（`scripts/matcher_insights.py`）。手で編集しない。**
 > 自由記述の原文は載せない（プライバシーポリシーの約束）。頻出語と件数のみ。
 
-集計 2027-01-02 19:19 JST ／ 診断URL https://hidamari-kosodachi.com/matcher/
+集計 2027-01-02 20:02 JST ／ 診断URL https://hidamari-kosodachi.com/matcher/
 
 ## サマリ
 
